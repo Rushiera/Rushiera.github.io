@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "32 次提交 · 2026-11 → 2026-11",
-    "ver": "156762c",
+    "sub": "33 次提交 · 2026-11 → 2026-12",
+    "ver": "b179000",
     "updated": "2026-12-02",
     "contract": {
       "views": [
@@ -488,6 +488,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 156762c"
+            },
+            {
+              "v": "b179000",
+              "date": "12-02",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v2.03 旁路放行 OneDrive 分享族（bypass-onedrive-share）",
+              "items": [
+                "Rushiera",
+                "b17900020c"
+              ],
+              "status": "done",
+              "evidence": "git b179000"
             }
           ]
         }

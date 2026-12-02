@@ -1,8 +1,18 @@
 window.GIT_TIMELINES = {
- "generatedAt": "2026-12-02 17:14",
+ "generatedAt": "2026-12-02 23:17",
  "public": true,
  "count": 16,
  "items": [
+  {
+   "pid": "ClashVerge",
+   "shown": 33,
+   "total": 33,
+   "from": "2026-11",
+   "to": "2026-12",
+   "file": "ClashVerge-git.js",
+   "public": true,
+   "source": "localgit"
+  },
   {
    "pid": "并发协议",
    "shown": 91,
@@ -32,16 +42,6 @@ window.GIT_TIMELINES = {
    "file": "ApiSiteAnalyzer-git.js",
    "public": true,
    "source": "repo"
-  },
-  {
-   "pid": "ClashVerge",
-   "shown": 32,
-   "total": 32,
-   "from": "2026-11",
-   "to": "2026-11",
-   "file": "ClashVerge-git.js",
-   "public": true,
-   "source": "localgit"
   },
   {
    "pid": "CloudDrive2",
