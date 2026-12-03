@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-04 01:31",
+ "generatedAt": "2026-12-04 02:32",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 1,
   "todoZone": 2,
   "active": 3,
-  "versions": 1577
+  "versions": 1578
  },
  "items": [
   {
@@ -102,7 +102,7 @@ window.PROJECTS = {
    ],
    "created": "",
    "todo": 38,
-   "changelog": 113,
+   "changelog": 114,
    "purpose": "Clash Verge Rev 2.5.8 装进 C:\\Program Files\\Clash Verge，用户数据按 Tauri 约定落在 %APPDATA% 与 %LOCALAPPDAT…",
    "archived": false
   },
