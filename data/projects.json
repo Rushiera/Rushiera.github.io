@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03 08:20",
+  "generatedAt": "2026-12-03 16:26",
   "public": true,
   "count": 18,
   "stats": {
@@ -271,7 +271,7 @@
         "Go"
       ],
       "created": "2026-08-03",
-      "todo": 35,
+      "todo": 36,
       "changelog": 70,
       "purpose": "Mau 仓 = CatHome5 的施工仓。",
       "archived": false
