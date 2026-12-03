@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "71 次提交 · 2026-11 → 2026-12",
-    "ver": "85ae0bc",
+    "sub": "72 次提交 · 2026-11 → 2026-12",
+    "ver": "6a69bd5",
     "updated": "2026-12-03",
     "contract": {
       "views": [
@@ -995,6 +995,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 85ae0bc"
+            },
+            {
+              "v": "6a69bd5",
+              "date": "12-04",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 撤 A393：cat.pause 恢复物理中止（立即停 + 已生成内容保留）",
+              "items": [
+                "Rushiera",
+                "6a69bd594b"
+              ],
+              "status": "done",
+              "evidence": "git 6a69bd5"
             }
           ]
         }
