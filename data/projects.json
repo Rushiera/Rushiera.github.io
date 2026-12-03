@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03 18:57",
+  "generatedAt": "2026-12-03 19:28",
   "public": true,
   "count": 18,
   "stats": {
     "focus": 0,
     "todoZone": 2,
     "active": 2,
-    "versions": 1574
+    "versions": 1575
   },
   "items": [
     {
@@ -260,7 +260,7 @@
       "pid": "Mau",
       "layer": "host",
       "type": "唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
-      "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-03 17:46:10 · incr · audio 退役 + Token 计费轮），见 `CHANGELOG.md` 首行）",
+      "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-03 19:00:28 · incr · G46 后续批次轮），见 `CHANGELOG.md` 首行）",
       "worker": "Coder",
       "jobs": [
         "Mau",
@@ -272,7 +272,7 @@
       ],
       "created": "2026-08-03",
       "todo": 36,
-      "changelog": 74,
+      "changelog": 75,
       "purpose": "Mau 仓 = CatHome5 的施工仓。",
       "archived": false
     },
