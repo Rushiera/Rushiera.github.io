@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-03 16:36:24 · incr · 定时面板轮），见 `CHANGELOG.md` 首行） · 待办 35",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-03 16:36:24 · incr · 定时面板轮），见 `CHANGELOG.md` 首行） · 待办 36",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -383,7 +383,7 @@ window.ARCH = {
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
         "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-03 16:36:24 · incr · 定时面板轮），见 `CHANGELOG.md` 首行）",
-        "待办 35"
+        "待办 36"
        ],
        "status": "partial",
        "evidence": "Project/Mau/project.md"
