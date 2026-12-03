@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "69 次提交 · 2026-11 → 2026-12",
-    "ver": "c6f7453",
+    "sub": "70 次提交 · 2026-11 → 2026-12",
+    "ver": "83d4d45",
     "updated": "2026-12-03",
     "contract": {
       "views": [
@@ -969,6 +969,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c6f7453"
+            },
+            {
+              "v": "83d4d45",
+              "date": "12-03",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 audio 退役 + Token 计费 A388–A390（G46 前两批）",
+              "items": [
+                "Rushiera",
+                "83d4d4573a"
+              ],
+              "status": "done",
+              "evidence": "git 83d4d45"
             }
           ]
         }
