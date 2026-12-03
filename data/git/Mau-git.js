@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "68 次提交 · 2026-11 → 2026-11",
-    "ver": "b5a964e",
+    "sub": "69 次提交 · 2026-11 → 2026-12",
+    "ver": "c6f7453",
     "updated": "2026-12-03",
     "contract": {
       "views": [
@@ -956,6 +956,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git b5a964e"
+            },
+            {
+              "v": "c6f7453",
+              "date": "12-03",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 定时面板：跨猫 delay 指令按本猫执行 + 孤儿循环清理 + delay.content",
+              "items": [
+                "Rushiera",
+                "c6f7453309"
+              ],
+              "status": "done",
+              "evidence": "git c6f7453"
             }
           ]
         }

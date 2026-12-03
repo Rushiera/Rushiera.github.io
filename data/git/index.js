@@ -1,5 +1,5 @@
 window.GIT_TIMELINES = {
- "generatedAt": "2026-12-03 16:26",
+ "generatedAt": "2026-12-03 16:56",
  "public": true,
  "count": 16,
  "items": [
@@ -12,6 +12,16 @@ window.GIT_TIMELINES = {
    "file": "ClashVerge-git.js",
    "public": true,
    "source": "localgit"
+  },
+  {
+   "pid": "Mau",
+   "shown": 69,
+   "total": 69,
+   "from": "2026-11",
+   "to": "2026-12",
+   "file": "Mau-git.js",
+   "public": true,
+   "source": "repo"
   },
   {
    "pid": "并发协议",
@@ -92,16 +102,6 @@ window.GIT_TIMELINES = {
    "file": "LosslessScaling-git.js",
    "public": true,
    "source": "localgit"
-  },
-  {
-   "pid": "Mau",
-   "shown": 68,
-   "total": 68,
-   "from": "2026-11",
-   "to": "2026-11",
-   "file": "Mau-git.js",
-   "public": true,
-   "source": "repo"
   },
   {
    "pid": "MOSSCatalog",
