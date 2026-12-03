@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-03 19:28",
+ "generatedAt": "2026-12-03 23:00",
  "public": true,
  "count": 18,
  "stats": {
-  "focus": 0,
-  "todoZone": 2,
+  "focus": 1,
+  "todoZone": 1,
   "active": 2,
-  "versions": 1575
+  "versions": 1576
  },
  "items": [
   {
@@ -352,8 +352,8 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "",
-   "todo": 48,
-   "changelog": 413,
+   "todo": 49,
+   "changelog": 414,
    "purpose": "两件事，一条主线：让自主推进有据可依。",
    "archived": false
   }

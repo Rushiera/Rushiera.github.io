@@ -107,7 +107,7 @@ window.ARCH = {
         "CSharp",
         "CatHome"
        ],
-       "note": "v0.374 · 待办 48",
+       "note": "v0.374 · 待办 49",
        "evidence": "Project/并发协议/project.md"
       },
       {
@@ -604,7 +604,7 @@ window.ARCH = {
        "title": "并发协议 · 跨项目并发调度 + 项目档案索引平台（工具层）",
        "items": [
         "v0.374",
-        "待办 48"
+        "待办 49"
        ],
        "status": "partial",
        "evidence": "Project/并发协议/project.md"
