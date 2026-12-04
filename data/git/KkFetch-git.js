@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "11 次提交 · 2026-11 → 2026-11",
-    "ver": "845c4d2",
+    "sub": "12 次提交 · 2026-11 → 2026-12",
+    "ver": "87b46b1",
     "updated": "2026-12-04",
     "contract": {
       "views": [
@@ -215,6 +215,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 845c4d2"
+            },
+            {
+              "v": "87b46b1",
+              "date": "12-05",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.41.0 MEGA 批量下载：多出口调度 + 匿名客户端 megalib（tools/mega-dl，仅脚本）",
+              "items": [
+                "Rushiera",
+                "87b46b1b3b"
+              ],
+              "status": "done",
+              "evidence": "git 87b46b1"
             }
           ]
         }
