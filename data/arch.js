@@ -172,7 +172,7 @@ window.ARCH = {
         "Node",
         "Git"
        ],
-       "note": "v0.77（2026-11-22 eCloud 传输协议面：下载链 / 上传三阶段 / 签名算法 hex 直读 / 上传域鉴权实测）· 上游基线 `c8d5413d0` · 待办 15",
+       "note": "v0.78（2026-12-04 工作区体量治理：删重复引擎副本 / 安装包 zip / 一次性 WPR 轨迹 / IL2CPP 取样，回收 3.04 GB）· 上游基线 `c8d5413d0` · 待办 16",
        "evidence": "Project/REA/project.md"
       },
       {
@@ -473,8 +473,8 @@ window.ARCH = {
        "lane": "agent",
        "title": "REA · 逆向工程 MCP server + CLI（TypeScript / Node 24）",
        "items": [
-        "v0.77（2026-11-22 eCloud 传输协议面：下载链 / 上传三阶段 / 签名算法 hex 直读 / 上传域鉴权实测）· 上游基线 `c8d5413d0`",
-        "待办 15"
+        "v0.78（2026-12-04 工作区体量治理：删重复引擎副本 / 安装包 zip / 一次性 WPR 轨迹 / IL2CPP 取样，回收 3.04 GB）· 上游基线 `c8d5413d0`",
+        "待办 16"
        ],
        "status": "partial",
        "evidence": "Project/REA/project.md"

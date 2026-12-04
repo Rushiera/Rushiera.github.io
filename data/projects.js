@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-05 00:45",
+ "generatedAt": "2026-12-05 01:16",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 0,
   "todoZone": 3,
   "active": 3,
-  "versions": 1580
+  "versions": 1582
  },
  "items": [
   {
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 36,
-   "changelog": 77,
+   "changelog": 78,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },
@@ -280,7 +280,7 @@ window.PROJECTS = {
    "pid": "REA",
    "layer": "agent",
    "type": "逆向工程 MCP server + CLI（TypeScript / Node 24）",
-   "version": "v0.77（2026-11-22 eCloud 传输协议面：下载链 / 上传三阶段 / 签名算法 hex 直读 / 上传域鉴权实测）· 上游基线 `c8d5413d0`",
+   "version": "v0.78（2026-12-04 工作区体量治理：删重复引擎副本 / 安装包 zip / 一次性 WPR 轨迹 / IL2CPP 取样，回收 3.04 GB）· 上游基线 `c8d5413d0`",
    "worker": "Coder",
    "jobs": [
     "Node",
@@ -291,8 +291,8 @@ window.PROJECTS = {
     "Node.js"
    ],
    "created": "2026-10-21",
-   "todo": 15,
-   "changelog": 79,
+   "todo": 16,
+   "changelog": 80,
    "purpose": "本支可改、可验、可自持的逆向工程底座",
    "archived": false
   },
