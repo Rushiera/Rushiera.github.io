@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "72 次提交 · 2026-11 → 2026-12",
-    "ver": "6a69bd5",
+    "sub": "73 次提交 · 2026-11 → 2026-12",
+    "ver": "4cfee7b",
     "updated": "2026-12-04",
     "contract": {
       "views": [
@@ -1008,6 +1008,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 6a69bd5"
+            },
+            {
+              "v": "4cfee7b",
+              "date": "12-05",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 browser-headful 有头窗口不可见修复（HideWindow 仅用于无界面子工具）",
+              "items": [
+                "Rushiera",
+                "4cfee7b64c"
+              ],
+              "status": "done",
+              "evidence": "git 4cfee7b"
             }
           ]
         }
