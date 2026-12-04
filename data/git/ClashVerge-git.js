@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "33 次提交 · 2026-11 → 2026-12",
-    "ver": "b179000",
+    "sub": "34 次提交 · 2026-11 → 2026-12",
+    "ver": "956c476",
     "updated": "2026-12-04",
     "contract": {
       "views": [
@@ -501,6 +501,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git b179000"
+            },
+            {
+              "v": "956c476",
+              "date": "12-05",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "2026-12-05 00:04: fallback snapshot",
+              "items": [
+                "Rushiera",
+                "956c476b9d"
+              ],
+              "status": "done",
+              "evidence": "git 956c476"
             }
           ]
         }
