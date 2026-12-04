@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-05 02:54",
+ "generatedAt": "2026-12-05 03:54",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 3,
   "todoZone": 1,
   "active": 4,
-  "versions": 1584
+  "versions": 1585
  },
  "items": [
   {
@@ -341,7 +341,7 @@ window.PROJECTS = {
    "pid": "并发协议",
    "layer": "host",
    "type": "跨项目并发调度 + 项目档案索引平台（工具层）",
-   "version": "v0.374",
+   "version": "v0.375",
    "worker": "Majordomo",
    "jobs": [
     "CSharp",
@@ -352,8 +352,8 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "",
-   "todo": 49,
-   "changelog": 414,
+   "todo": 50,
+   "changelog": 415,
    "purpose": "两件事，一条主线：让自主推进有据可依。",
    "archived": false
   }

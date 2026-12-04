@@ -1,8 +1,18 @@
 window.GIT_TIMELINES = {
- "generatedAt": "2026-12-05 02:54",
+ "generatedAt": "2026-12-05 03:55",
  "public": true,
  "count": 16,
  "items": [
+  {
+   "pid": "并发协议",
+   "shown": 92,
+   "total": 92,
+   "from": "2026-11",
+   "to": "2026-12",
+   "file": "并发协议-git.js",
+   "public": true,
+   "source": "localgit"
+  },
   {
    "pid": "ClashVerge",
    "shown": 34,
@@ -22,16 +32,6 @@ window.GIT_TIMELINES = {
    "file": "Mau-git.js",
    "public": true,
    "source": "repo"
-  },
-  {
-   "pid": "并发协议",
-   "shown": 91,
-   "total": 91,
-   "from": "2026-11",
-   "to": "2026-11",
-   "file": "并发协议-git.js",
-   "public": true,
-   "source": "localgit"
   },
   {
    "pid": "ACS",

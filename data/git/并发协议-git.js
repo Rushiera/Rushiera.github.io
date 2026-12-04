@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "并发协议",
     "title": "并发协议 提交时间线",
-    "sub": "91 次提交 · 2026-11 → 2026-11",
-    "ver": "807494b",
+    "sub": "92 次提交 · 2026-11 → 2026-12",
+    "ver": "b3031c2",
     "updated": "2026-12-04",
     "contract": {
       "views": [
@@ -1255,6 +1255,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 807494b"
+            },
+            {
+              "v": "b3031c2",
+              "date": "12-05",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.375 工程迁 workspace 根：停面板后同卷 rename + 引用改写 427 处 + 编译部署重建",
+              "items": [
+                "Rushiera",
+                "b3031c2ff8"
+              ],
+              "status": "done",
+              "evidence": "git b3031c2"
             }
           ]
         }
