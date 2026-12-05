@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-05 08:26",
+ "generatedAt": "2026-12-05 08:57",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 5,
   "todoZone": 0,
   "active": 5,
-  "versions": 1588
+  "versions": 1589
  },
  "items": [
   {
@@ -208,8 +208,8 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "2026-09-25",
-   "todo": 4,
-   "changelog": 47,
+   "todo": 5,
+   "changelog": 48,
    "purpose": "人在浏览器内",
    "archived": false
   },
