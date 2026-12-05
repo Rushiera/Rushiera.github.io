@@ -4,7 +4,7 @@ window.ARCH = {
   "title": "Rushiera",
   "sub": "18 个项目 · 5 层 · 按工程域划分",
   "ver": "v1",
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "roleLabels": true,
   "fit": "width"
  },
@@ -297,7 +297,7 @@ window.ARCH = {
         "CSharp",
         "KkFetch"
        ],
-       "note": "v0.40.0 · 待办 7",
+       "note": "v0.40.0 · 待办 9",
        "evidence": "Project/KkFetch/project.md"
       },
       {
@@ -409,7 +409,7 @@ window.ARCH = {
        "title": "KkFetch · 外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
        "items": [
         "v0.40.0",
-        "待办 7"
+        "待办 9"
        ],
        "status": "partial",
        "evidence": "Project/KkFetch/project.md"
