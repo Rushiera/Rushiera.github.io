@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "14 次提交 · 2026-11 → 2026-12",
-    "ver": "6f795cd",
+    "sub": "15 次提交 · 2026-11 → 2026-12",
+    "ver": "8cbb66b",
     "updated": "2026-12-09",
     "contract": {
       "views": [
@@ -254,6 +254,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 6f795cd"
+            },
+            {
+              "v": "8cbb66b",
+              "date": "12-10",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "2026-12-10 03:14: fallback snapshot",
+              "items": [
+                "Rushiera",
+                "8cbb66b1dd"
+              ],
+              "status": "done",
+              "evidence": "git 8cbb66b"
             }
           ]
         }
