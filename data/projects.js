@@ -1,11 +1,11 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-09 08:23",
+ "generatedAt": "2026-12-09 22:31",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 0,
-  "todoZone": 1,
-  "active": 1,
+  "todoZone": 0,
+  "active": 0,
   "versions": 1593
  },
  "items": [
