@@ -4,7 +4,7 @@ window.ARCH = {
   "title": "Rushiera",
   "sub": "18 个项目 · 5 层 · 按工程域划分",
   "ver": "v1",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "roleLabels": true,
   "fit": "width"
  },
