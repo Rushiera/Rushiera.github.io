@@ -3,7 +3,7 @@ window.ARCH = {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
     "sub": "16 次提交 · 2026-11 → 2026-12",
-    "ver": "d4e3302",
+    "ver": "c8fc8f6",
     "updated": "2026-12-15",
     "contract": {
       "views": [
@@ -230,56 +230,56 @@ window.ARCH = {
               "evidence": "git 87b46b1"
             },
             {
-              "v": "2fe780c",
+              "v": "92e3b4b",
               "date": "12-05",
               "group": "2026-12",
               "lane": "other",
-              "title": "2026-12-05 08:44: fallback snapshot",
+              "title": "快照 2026-12-05 08:44 — KkFetch.Core 改 + mega-dl 工具 9 件 + gofile browser/server 改（15f +1241/-95）",
               "items": [
                 "Rushiera",
-                "2fe780c87b"
+                "92e3b4b1fd"
               ],
               "status": "done",
-              "evidence": "git 2fe780c"
+              "evidence": "git 92e3b4b"
             },
             {
-              "v": "6f795cd",
+              "v": "ea8f95b",
               "date": "12-05",
               "group": "2026-12",
               "lane": "other",
-              "title": "2026-12-05 23:48: fallback snapshot",
+              "title": "快照 2026-12-05 23:48 — tools/gofile-dl 新目录 17 件（download/audit/breakdown…）（17f +2307）",
               "items": [
                 "Rushiera",
-                "6f795cd7c7"
+                "ea8f95bc07"
               ],
               "status": "done",
-              "evidence": "git 6f795cd"
+              "evidence": "git ea8f95b"
             },
             {
-              "v": "8cbb66b",
+              "v": "3c4057b",
               "date": "12-10",
               "group": "2026-12",
               "lane": "other",
-              "title": "2026-12-10 03:14: fallback snapshot",
+              "title": "快照 2026-12-10 03:14 — egress.py 新增 + gocdp/run_download 改（3f +358/-24）",
               "items": [
                 "Rushiera",
-                "8cbb66b1dd"
+                "3c4057b110"
               ],
               "status": "done",
-              "evidence": "git 8cbb66b"
+              "evidence": "git 3c4057b"
             },
             {
-              "v": "d4e3302",
+              "v": "c8fc8f6",
               "date": "12-14",
               "group": "2026-12",
               "lane": "other",
-              "title": "2026-12-14 14:30: fallback snapshot",
+              "title": "快照 2026-12-14 14:30 — catbox/gofile 下载探针与 fix_xj_one 等 9 件（9f +651/-2）",
               "items": [
                 "Rushiera",
-                "d4e3302515"
+                "c8fc8f6cb2"
               ],
               "status": "done",
-              "evidence": "git d4e3302"
+              "evidence": "git c8fc8f6"
             }
           ]
         }

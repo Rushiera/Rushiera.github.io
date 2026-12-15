@@ -3,7 +3,7 @@ window.ARCH = {
     "project": "并发协议",
     "title": "并发协议 提交时间线",
     "sub": "92 次提交 · 2026-11 → 2026-12",
-    "ver": "b3031c2",
+    "ver": "a8af108",
     "updated": "2026-12-15",
     "contract": {
       "views": [
@@ -1244,30 +1244,30 @@ window.ARCH = {
               "evidence": "git 30831b3"
             },
             {
-              "v": "807494b",
+              "v": "93a04e1",
               "date": "11-23",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-23 14:28: fallback snapshot",
+              "title": "快照 2026-11-23 14:28 — Entrust 引擎派生/持久/救援（RescueReset.cs · EntrustDerive/Engine/Persist）+ 面板与状态（51f +4509/-119）",
               "items": [
                 "Rushiera",
-                "807494b7c4"
+                "93a04e124e"
               ],
               "status": "done",
-              "evidence": "git 807494b"
+              "evidence": "git 93a04e1"
             },
             {
-              "v": "b3031c2",
+              "v": "a8af108",
               "date": "12-05",
               "group": "2026-12",
               "lane": "other",
               "title": "0.375 工程迁 workspace 根：停面板后同卷 rename + 引用改写 427 处 + 编译部署重建",
               "items": [
                 "Rushiera",
-                "b3031c2ff8"
+                "a8af108cc4"
               ],
               "status": "done",
-              "evidence": "git b3031c2"
+              "evidence": "git a8af108"
             }
           ]
         }

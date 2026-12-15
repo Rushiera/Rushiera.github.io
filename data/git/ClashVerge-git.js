@@ -3,7 +3,7 @@ window.ARCH = {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
     "sub": "34 次提交 · 2026-11 → 2026-12",
-    "ver": "956c476",
+    "ver": "2779581",
     "updated": "2026-12-15",
     "contract": {
       "views": [
@@ -412,108 +412,108 @@ window.ARCH = {
               "evidence": "git bbfb274"
             },
             {
-              "v": "b3b753a",
+              "v": "0495c6c",
               "date": "11-23",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-23 17:35: fallback snapshot",
+              "title": "快照 2026-11-23 17:35 — mihomo v1.19.34-phase8 构建 + windivert q65 诊断脚本 + Program.cs 改（24f +652/-30）",
               "items": [
                 "Rushiera",
-                "b3b753afde"
+                "0495c6cc33"
               ],
               "status": "done",
-              "evidence": "git b3b753a"
+              "evidence": "git 0495c6c"
             },
             {
-              "v": "231d25a",
+              "v": "517beb1",
               "date": "11-27",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-27 01:28: fallback snapshot",
+              "title": "快照 2026-11-27 01:28 — out-route-bypass 路由表 +21/-2（1f）",
               "items": [
                 "Rushiera",
-                "231d25a137"
+                "517beb144f"
               ],
               "status": "done",
-              "evidence": "git 231d25a"
+              "evidence": "git 517beb1"
             },
             {
-              "v": "8ac2798",
+              "v": "d5c5a8e",
               "date": "11-27",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-27 01:43: fallback snapshot",
+              "title": "快照 2026-11-27 01:43 — out-route-bypass 表 +7/-2（1f）",
               "items": [
                 "Rushiera",
-                "8ac2798cc9"
+                "d5c5a8e9f3"
               ],
               "status": "done",
-              "evidence": "git 8ac2798"
+              "evidence": "git d5c5a8e"
             },
             {
-              "v": "73a1f05",
+              "v": "9d47d91",
               "date": "11-30",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-30 16:02: fallback snapshot",
+              "title": "快照 2026-11-30 16:02 — out-route-bypass 表 +7（1f）",
               "items": [
                 "Rushiera",
-                "73a1f05807"
+                "9d47d91485"
               ],
               "status": "done",
-              "evidence": "git 73a1f05"
+              "evidence": "git 9d47d91"
             },
             {
-              "v": "1a0eb3f",
+              "v": "feb86a1",
               "date": "11-30",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-30 16:33: fallback snapshot",
+              "title": "快照 2026-11-30 16:33 — 新增 reload.mjs + switch-mode.mjs 改（2f +130/-21）",
               "items": [
                 "Rushiera",
-                "1a0eb3f789"
+                "feb86a1235"
               ],
               "status": "done",
-              "evidence": "git 1a0eb3f"
+              "evidence": "git feb86a1"
             },
             {
-              "v": "156762c",
+              "v": "31f146b",
               "date": "11-30",
               "group": "2026-11",
               "lane": "other",
-              "title": "2026-11-30 16:55: fallback snapshot",
+              "title": "快照 2026-11-30 16:55 — out-route-bypass 表 +12（1f）",
               "items": [
                 "Rushiera",
-                "156762cc07"
+                "31f146bd16"
               ],
               "status": "done",
-              "evidence": "git 156762c"
+              "evidence": "git 31f146b"
             },
             {
-              "v": "b179000",
+              "v": "6f6cc1c",
               "date": "12-02",
               "group": "2026-12",
               "lane": "other",
               "title": "v2.03 旁路放行 OneDrive 分享族（bypass-onedrive-share）",
               "items": [
                 "Rushiera",
-                "b17900020c"
+                "6f6cc1c40c"
               ],
               "status": "done",
-              "evidence": "git b179000"
+              "evidence": "git 6f6cc1c"
             },
             {
-              "v": "956c476",
+              "v": "2779581",
               "date": "12-05",
               "group": "2026-12",
               "lane": "other",
-              "title": "2026-12-05 00:04: fallback snapshot",
+              "title": "快照 2026-12-05 00:04 — out-route-bypass 表 +7（1f）",
               "items": [
                 "Rushiera",
-                "956c476b9d"
+                "2779581efc"
               ],
               "status": "done",
-              "evidence": "git 956c476"
+              "evidence": "git 2779581"
             }
           ]
         }
