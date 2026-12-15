@@ -1,5 +1,5 @@
 window.GIT_TIMELINES = {
- "generatedAt": "2026-12-16 04:03",
+ "generatedAt": "2026-12-16 06:04",
  "public": true,
  "count": 16,
  "items": [
@@ -11,7 +11,7 @@ window.GIT_TIMELINES = {
    "to": "2026-12",
    "file": "并发协议-git.js",
    "public": true,
-   "source": "localgit"
+   "source": "repo"
   },
   {
    "pid": "ClashVerge",
