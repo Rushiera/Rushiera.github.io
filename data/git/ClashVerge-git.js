@@ -10,11 +10,11 @@ window.ARCH = {
         "git"
       ]
     },
-    "repo": "D:\\Mau\\localGit\\ClashVerge",
+    "repo": "D:\\Mau\\WorkSpace\\tools\\work\\ClashVerge",
     "sources": [
       {
         "label": "数据源：git log（--reverse，含提交人）",
-        "path": "D:\\Mau\\localGit\\ClashVerge (branch master)"
+        "path": "D:\\Mau\\WorkSpace\\tools\\work\\ClashVerge (branch main)"
       }
     ]
   },

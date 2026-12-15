@@ -1,5 +1,5 @@
 window.GIT_TIMELINES = {
- "generatedAt": "2026-12-16 02:33",
+ "generatedAt": "2026-12-16 04:03",
  "public": true,
  "count": 16,
  "items": [
@@ -21,7 +21,7 @@ window.GIT_TIMELINES = {
    "to": "2026-12",
    "file": "ClashVerge-git.js",
    "public": true,
-   "source": "localgit"
+   "source": "repo"
   },
   {
    "pid": "KkFetch",
