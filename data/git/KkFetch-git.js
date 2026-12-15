@@ -10,11 +10,11 @@ window.ARCH = {
         "git"
       ]
     },
-    "repo": "D:\\Mau\\localGit\\KkFetch",
+    "repo": "D:\\Mau\\WorkSpace\\KkFetch",
     "sources": [
       {
         "label": "数据源：git log（--reverse，含提交人）",
-        "path": "D:\\Mau\\localGit\\KkFetch (branch master)"
+        "path": "D:\\Mau\\WorkSpace\\KkFetch (branch main)"
       }
     ]
   },
