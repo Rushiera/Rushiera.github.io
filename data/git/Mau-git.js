@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "73 次提交 · 2026-11 → 2026-12",
-    "ver": "4cfee7b",
+    "sub": "74 次提交 · 2026-11 → 2026-12",
+    "ver": "8dbfac1",
     "updated": "2026-12-16",
     "contract": {
       "views": [
@@ -1021,6 +1021,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 4cfee7b"
+            },
+            {
+              "v": "8dbfac1",
+              "date": "12-17",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "Rushiera 0.36.9 长输出 60 秒流中断根治 + STREAM_CLOSED 保留内容续传",
+              "items": [
+                "Rushiera",
+                "8dbfac16da"
+              ],
+              "status": "done",
+              "evidence": "git 8dbfac1"
             }
           ]
         }
