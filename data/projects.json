@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-16 08:04",
+  "generatedAt": "2026-12-16 21:40",
   "public": true,
   "count": 18,
   "stats": {
-    "focus": 3,
-    "todoZone": 0,
+    "focus": 0,
+    "todoZone": 3,
     "active": 3,
     "versions": 1601
   },
