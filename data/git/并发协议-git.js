@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "并发协议",
     "title": "并发协议 提交时间线",
-    "sub": "92 次提交 · 2026-11 → 2026-12",
-    "ver": "a8af108",
+    "sub": "93 次提交 · 2026-11 → 2026-12",
+    "ver": "3dd0fde",
     "updated": "2026-12-16",
     "contract": {
       "views": [
@@ -1268,6 +1268,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git a8af108"
+            },
+            {
+              "v": "3dd0fde",
+              "date": "12-17",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.377 history 自动提交：见证者 job 三槽 09/17/01（无变化不提交 · 失败不重试）",
+              "items": [
+                "Rushiera",
+                "3dd0fde322"
+              ],
+              "status": "done",
+              "evidence": "git 3dd0fde"
             }
           ]
         }

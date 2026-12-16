@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17 00:11",
+  "generatedAt": "2026-12-17 01:41",
   "public": true,
   "count": 18,
   "stats": {
     "focus": 0,
     "todoZone": 3,
     "active": 3,
-    "versions": 1601
+    "versions": 1602
   },
   "items": [
     {
@@ -353,7 +353,7 @@
       ],
       "created": "",
       "todo": 50,
-      "changelog": 416,
+      "changelog": 417,
       "purpose": "两件事，一条主线：让自主推进有据可依。",
       "archived": false
     }
