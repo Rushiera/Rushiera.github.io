@@ -1,5 +1,5 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-18 00:25",
+ "generatedAt": "2026-12-18 06:28",
  "public": true,
  "count": 18,
  "stats": {
@@ -271,7 +271,7 @@ window.PROJECTS = {
     "Go"
    ],
    "created": "2026-08-03",
-   "todo": 36,
+   "todo": 37,
    "changelog": 80,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
