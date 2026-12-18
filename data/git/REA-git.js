@@ -14,7 +14,7 @@ window.ARCH = {
     "sources": [
       {
         "label": "数据源：git log（--reverse，含提交人）",
-        "path": "D:\\Mau\\WorkSpace\\tools\\work\\REA (branch main)"
+        "path": "D:\\Mau\\WorkSpace\\tools\\work\\REA (branch ?)"
       }
     ]
   },
