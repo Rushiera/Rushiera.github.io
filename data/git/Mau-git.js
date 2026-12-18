@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "74 次提交 · 2026-11 → 2026-12",
-    "ver": "8dbfac1",
+    "sub": "75 次提交 · 2026-11 → 2026-12",
+    "ver": "4612944",
     "updated": "2026-12-18",
     "contract": {
       "views": [
@@ -1034,6 +1034,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 8dbfac1"
+            },
+            {
+              "v": "4612944",
+              "date": "12-19",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 超时真停：text-grep 超时中止扫描 + 超时回执带进度（已扫 N/M 文件 · 当前文件 · 已命中 N 条）",
+              "items": [
+                "Rushiera",
+                "4612944951"
+              ],
+              "status": "done",
+              "evidence": "git 4612944"
             }
           ]
         }
