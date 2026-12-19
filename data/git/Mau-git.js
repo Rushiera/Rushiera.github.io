@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "75 次提交 · 2026-11 → 2026-12",
-    "ver": "4612944",
+    "sub": "76 次提交 · 2026-11 → 2026-12",
+    "ver": "c0097a2",
     "updated": "2026-12-19",
     "contract": {
       "views": [
@@ -1047,6 +1047,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 4612944"
+            },
+            {
+              "v": "c0097a2",
+              "date": "12-19",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 工具包：八家 tools schema 打包 + 工具包选择 + 原生执行面 host/packexec",
+              "items": [
+                "Rushiera",
+                "c0097a22ae"
+              ],
+              "status": "done",
+              "evidence": "git c0097a2"
             }
           ]
         }
