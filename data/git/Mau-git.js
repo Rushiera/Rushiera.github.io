@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "76 次提交 · 2026-11 → 2026-12",
-    "ver": "c0097a2",
+    "sub": "77 次提交 · 2026-11 → 2026-12",
+    "ver": "4918d89",
     "updated": "2026-12-19",
     "contract": {
       "views": [
@@ -1060,6 +1060,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c0097a2"
+            },
+            {
+              "v": "4918d89",
+              "date": "12-19",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 工具包细节 + 本地子代理 + G42 mau-setup 走 Go 部署链",
+              "items": [
+                "Rushiera",
+                "4918d89b3c"
+              ],
+              "status": "done",
+              "evidence": "git 4918d89"
             }
           ]
         }
