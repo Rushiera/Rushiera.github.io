@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "77 次提交 · 2026-11 → 2026-12",
-    "ver": "4918d89",
+    "sub": "78 次提交 · 2026-11 → 2026-12",
+    "ver": "15e85f3",
     "updated": "2026-12-19",
     "contract": {
       "views": [
@@ -1073,6 +1073,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 4918d89"
+            },
+            {
+              "v": "15e85f3",
+              "date": "12-19",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 workflow 原生执行面（dsh / claude-code）+ 顺位1 Antigravity 复测（壳 UI parallel / mock 并行 id 碰撞 / 残留清理）",
+              "items": [
+                "Rushiera",
+                "15e85f3399"
+              ],
+              "status": "done",
+              "evidence": "git 15e85f3"
             }
           ]
         }
