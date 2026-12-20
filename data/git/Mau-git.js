@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "79 次提交 · 2026-11 → 2026-12",
-    "ver": "bc3ebc7",
+    "sub": "80 次提交 · 2026-11 → 2026-12",
+    "ver": "f2a1227",
     "updated": "2026-12-20",
     "contract": {
       "views": [
@@ -1099,6 +1099,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git bc3ebc7"
+            },
+            {
+              "v": "f2a1227",
+              "date": "12-20",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 G18 前端源入库 host/html + workflow 后台按客户端语义 + 12-19 推理现场补记",
+              "items": [
+                "Rushiera",
+                "f2a12274bd"
+              ],
+              "status": "done",
+              "evidence": "git f2a1227"
             }
           ]
         }

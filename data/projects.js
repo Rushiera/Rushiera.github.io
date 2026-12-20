@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-20 12:28",
+ "generatedAt": "2026-12-20 15:00",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 1,
   "todoZone": 1,
   "active": 2,
-  "versions": 1614
+  "versions": 1616
  },
  "items": [
   {
@@ -260,7 +260,7 @@ window.PROJECTS = {
    "pid": "Mau",
    "layer": "host",
    "type": "唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
-   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-20 12:06:27 · incr · 补差修复轮），见 `CHANGELOG.md` 首行）",
+   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-20 14:41:19 · incr · G18 前端源 + workflow 后台轮），见 `CHANGELOG.md` 首行）",
    "worker": "Coder",
    "jobs": [
     "Mau",
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 37,
-   "changelog": 89,
+   "changelog": 91,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },
