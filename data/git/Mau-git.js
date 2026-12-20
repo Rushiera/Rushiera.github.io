@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "80 次提交 · 2026-11 → 2026-12",
-    "ver": "f2a1227",
+    "sub": "81 次提交 · 2026-11 → 2026-12",
+    "ver": "36f5f94",
     "updated": "2026-12-20",
     "contract": {
       "views": [
@@ -1112,6 +1112,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git f2a1227"
+            },
+            {
+              "v": "36f5f94",
+              "date": "12-20",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 workflow 参数落地：scriptPath + 预置工作流库 name + 内联脚本副本",
+              "items": [
+                "Rushiera",
+                "36f5f9439e"
+              ],
+              "status": "done",
+              "evidence": "git 36f5f94"
             }
           ]
         }
