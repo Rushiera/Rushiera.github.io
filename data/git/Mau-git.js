@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "82 次提交 · 2026-11 → 2026-12",
-    "ver": "cfeb972",
+    "sub": "83 次提交 · 2026-11 → 2026-12",
+    "ver": "66a3519",
     "updated": "2026-12-20",
     "contract": {
       "views": [
@@ -1138,6 +1138,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git cfeb972"
+            },
+            {
+              "v": "66a3519",
+              "date": "12-20",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 真链路验修 2 bug：llm 400 读体先于 cancel · dsh 相对路径/受控根地址",
+              "items": [
+                "Rushiera",
+                "66a35196c7"
+              ],
+              "status": "done",
+              "evidence": "git 66a3519"
             }
           ]
         }
