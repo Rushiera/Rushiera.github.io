@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "81 次提交 · 2026-11 → 2026-12",
-    "ver": "36f5f94",
+    "sub": "82 次提交 · 2026-11 → 2026-12",
+    "ver": "cfeb972",
     "updated": "2026-12-20",
     "contract": {
       "views": [
@@ -1125,6 +1125,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 36f5f94"
+            },
+            {
+              "v": "cfeb972",
+              "date": "12-20",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 workflow resumeFromRunId + 并发 / dsh glob·grep·read 对齐 / codex-app 壳 / G43 快照按需 / G44 超限前置",
+              "items": [
+                "Rushiera",
+                "cfeb9728b1"
+              ],
+              "status": "done",
+              "evidence": "git cfeb972"
             }
           ]
         }
