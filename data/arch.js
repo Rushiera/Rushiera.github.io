@@ -297,7 +297,7 @@ window.ARCH = {
         "CSharp",
         "KkFetch"
        ],
-       "note": "v0.44.5 · 待办 7",
+       "note": "v0.44.6 · 待办 8",
        "evidence": "Project/KkFetch/project.md"
       },
       {
@@ -408,8 +408,8 @@ window.ARCH = {
        "lane": "tool",
        "title": "KkFetch · 外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
        "items": [
-        "v0.44.5",
-        "待办 7"
+        "v0.44.6",
+        "待办 8"
        ],
        "status": "partial",
        "evidence": "Project/KkFetch/project.md"
