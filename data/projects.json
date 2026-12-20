@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20 09:26",
+  "generatedAt": "2026-12-20 09:57",
   "public": true,
   "count": 18,
   "stats": {
     "focus": 1,
     "todoZone": 1,
     "active": 2,
-    "versions": 1612
+    "versions": 1613
   },
   "items": [
     {
@@ -197,7 +197,7 @@
       "pid": "KkFetch",
       "layer": "tool",
       "type": "外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
-      "version": "v0.44.6",
+      "version": "v0.44.7",
       "worker": "Coder",
       "jobs": [
         "CSharp",
@@ -209,7 +209,7 @@
       ],
       "created": "2026-09-25",
       "todo": 8,
-      "changelog": 59,
+      "changelog": 60,
       "purpose": "人在浏览器内",
       "archived": false
     },
