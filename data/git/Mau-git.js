@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "78 次提交 · 2026-11 → 2026-12",
-    "ver": "15e85f3",
+    "sub": "79 次提交 · 2026-11 → 2026-12",
+    "ver": "bc3ebc7",
     "updated": "2026-12-20",
     "contract": {
       "views": [
@@ -1086,6 +1086,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 15e85f3"
+            },
+            {
+              "v": "bc3ebc7",
+              "date": "12-20",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 补差修复：重启后会话视图打乱（AppendTailMissing 不再补已有独立思考块的重复块 + 载入清理 PruneDuplicateReasonBackfill）",
+              "items": [
+                "Rushiera",
+                "bc3ebc7aec"
+              ],
+              "status": "done",
+              "evidence": "git bc3ebc7"
             }
           ]
         }
