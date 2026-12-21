@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "CloudDrive2",
     "title": "CloudDrive2 提交时间线",
-    "sub": "1 次提交 · 2026-11 → 2026-11",
-    "ver": "3a0ec57",
+    "sub": "2 次提交 · 2026-11 → 2026-12",
+    "ver": "5ab9255",
     "updated": "2026-12-21",
     "contract": {
       "views": [
@@ -85,6 +85,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 3a0ec57"
+            },
+            {
+              "v": "5ab9255",
+              "date": "12-21",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.12 上传慢根因排查（路径丢包→TCP 重传 10–20%）；核销 todo8；gitignore 补运行数据排除",
+              "items": [
+                "Rushiera",
+                "5ab92557eb"
+              ],
+              "status": "done",
+              "evidence": "git 5ab9255"
             }
           ]
         }

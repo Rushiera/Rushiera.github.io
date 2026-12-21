@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-21 10:44",
+ "generatedAt": "2026-12-21 15:16",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 1,
   "todoZone": 1,
   "active": 2,
-  "versions": 1621
+  "versions": 1623
  },
  "items": [
   {
@@ -110,13 +110,13 @@ window.PROJECTS = {
    "pid": "CloudDrive2",
    "layer": "game",
    "type": "第三方安卓 APK —— 二次开发（备份可靠性：后台自动备份 + 同步 bug）",
-   "version": "v0.8",
+   "version": "v0.12",
    "worker": "Coder",
    "jobs": [],
    "tech": [],
    "created": "2026-10-06",
-   "todo": 9,
-   "changelog": 22,
+   "todo": 8,
+   "changelog": 24,
    "purpose": "既有目的（上游自带）：",
    "archived": false
   },

@@ -198,7 +198,7 @@ window.ARCH = {
        "tags": [
         "Coder"
        ],
-       "note": "v0.8 · 待办 9",
+       "note": "v0.12 · 待办 8",
        "evidence": "Project/CloudDrive2/project.md"
       },
       {
@@ -460,8 +460,8 @@ window.ARCH = {
        "lane": "game",
        "title": "CloudDrive2 · 第三方安卓 APK —— 二次开发（备份可靠性：后台自动备份 + 同步 bug）",
        "items": [
-        "v0.8",
-        "待办 9"
+        "v0.12",
+        "待办 8"
        ],
        "status": "partial",
        "evidence": "Project/CloudDrive2/project.md"
