@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "34 次提交 · 2026-11 → 2026-12",
-    "ver": "2779581",
+    "sub": "35 次提交 · 2026-11 → 2026-12",
+    "ver": "9832bff",
     "updated": "2026-12-21",
     "contract": {
       "views": [
@@ -514,6 +514,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 2779581"
+            },
+            {
+              "v": "9832bff",
+              "date": "12-21",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v2.07 补提交：out-route-bypass 表 +7（bypass-gigafile）",
+              "items": [
+                "Rushiera",
+                "9832bff0ff"
+              ],
+              "status": "done",
+              "evidence": "git 9832bff"
             }
           ]
         }
