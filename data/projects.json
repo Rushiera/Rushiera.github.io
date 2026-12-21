@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21 08:12",
+  "generatedAt": "2026-12-21 08:42",
   "public": true,
   "count": 18,
   "stats": {
     "focus": 1,
     "todoZone": 1,
     "active": 2,
-    "versions": 1619
+    "versions": 1620
   },
   "items": [
     {
@@ -271,8 +271,8 @@
         "Go"
       ],
       "created": "2026-08-03",
-      "todo": 37,
-      "changelog": 94,
+      "todo": 34,
+      "changelog": 95,
       "purpose": "Mau 仓 = CatHome5 的施工仓。",
       "archived": false
     },
