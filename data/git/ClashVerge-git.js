@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "35 次提交 · 2026-11 → 2026-12",
-    "ver": "9832bff",
+    "sub": "36 次提交 · 2026-11 → 2026-12",
+    "ver": "8240cd4",
     "updated": "2026-12-24",
     "contract": {
       "views": [
@@ -527,6 +527,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 9832bff"
+            },
+            {
+              "v": "8240cd4",
+              "date": "12-24",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v2.10 旁路放行 vk 站族（bypass-vk：vk.ru / vk.com / userapi.com → 三毛机场）",
+              "items": [
+                "Rushiera",
+                "8240cd4bcd"
+              ],
+              "status": "done",
+              "evidence": "git 8240cd4"
             }
           ]
         }
