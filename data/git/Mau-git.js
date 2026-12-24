@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "83 次提交 · 2026-11 → 2026-12",
-    "ver": "66a3519",
+    "sub": "85 次提交 · 2026-11 → 2026-12",
+    "ver": "b73d11d",
     "updated": "2026-12-24",
     "contract": {
       "views": [
@@ -1151,6 +1151,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 66a3519"
+            },
+            {
+              "v": "4f6fea8",
+              "date": "12-24",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 SSE 静默误杀 tool_calls arguments 流修复（EventToolCallsDelta）+ toolcallsse live 投影",
+              "items": [
+                "Rushiera",
+                "4f6fea8a8c"
+              ],
+              "status": "done",
+              "evidence": "git 4f6fea8"
+            },
+            {
+              "v": "b73d11d",
+              "date": "12-24",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 .gitignore 忽略 CatTemp/（mau-setup 默认报告落点）",
+              "items": [
+                "Rushiera",
+                "b73d11d678"
+              ],
+              "status": "done",
+              "evidence": "git b73d11d"
             }
           ]
         }
