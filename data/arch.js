@@ -4,7 +4,7 @@ window.ARCH = {
   "title": "Rushiera",
   "sub": "18 个项目 · 5 层 · 按工程域划分",
   "ver": "v1",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "roleLabels": true,
   "fit": "width"
  },
@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-24 23:24:33 · incr 14.1 s · G50 带图 400 摘图降级），见 `CHANGELOG.md` 首行） · 待办 36",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-24 23:24:33 · incr 14.1 s · G50 带图 400 摘图降级），见 `CHANGELOG.md` 首行） · 待办 35",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -383,7 +383,7 @@ window.ARCH = {
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
         "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-24 23:24:33 · incr 14.1 s · G50 带图 400 摘图降级），见 `CHANGELOG.md` 首行）",
-        "待办 36"
+        "待办 35"
        ],
        "status": "partial",
        "evidence": "Project/Mau/project.md"
