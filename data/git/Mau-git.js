@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "85 次提交 · 2026-11 → 2026-12",
-    "ver": "b73d11d",
+    "sub": "87 次提交 · 2026-11 → 2026-12",
+    "ver": "84e5fce",
     "updated": "2026-12-24",
     "contract": {
       "views": [
@@ -1177,6 +1177,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git b73d11d"
+            },
+            {
+              "v": "0fd3c3c",
+              "date": "12-24",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 工具决策持久块 toolcalls + 上工-11 查证（32,000 输出上限）+ 截断续写 lengthcontinue",
+              "items": [
+                "Rushiera",
+                "0fd3c3c974"
+              ],
+              "status": "done",
+              "evidence": "git 0fd3c3c"
+            },
+            {
+              "v": "84e5fce",
+              "date": "12-24",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 带图请求 400 prompt_too_long → 摘图降级重发（不学 contextLimit）+ 回滚/新会话清 contextOverCount（G50）",
+              "items": [
+                "Rushiera",
+                "84e5fce84d"
+              ],
+              "status": "done",
+              "evidence": "git 84e5fce"
             }
           ]
         }
