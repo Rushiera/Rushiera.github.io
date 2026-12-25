@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ApiSiteAnalyzer",
     "title": "ApiSiteAnalyzer 提交时间线",
-    "sub": "48 次提交 · 2026-10 → 2026-11",
-    "ver": "c3f22ff",
+    "sub": "49 次提交 · 2026-10 → 2026-12",
+    "ver": "cd9549f",
     "updated": "2026-12-25",
     "contract": {
       "views": [
@@ -696,6 +696,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c3f22ff"
+            },
+            {
+              "v": "cd9549f",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.26.4 中转站数据面切开：config 摘 workbuddy 站（自建服务直读壳台账）",
+              "items": [
+                "Rushiera",
+                "cd9549f264"
+              ],
+              "status": "done",
+              "evidence": "git cd9549f"
             }
           ]
         }
