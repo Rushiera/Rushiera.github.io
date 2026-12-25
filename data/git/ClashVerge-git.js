@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "36 次提交 · 2026-11 → 2026-12",
-    "ver": "8240cd4",
+    "sub": "37 次提交 · 2026-11 → 2026-12",
+    "ver": "c25e1e1",
     "updated": "2026-12-25",
     "contract": {
       "views": [
@@ -540,6 +540,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 8240cd4"
+            },
+            {
+              "v": "c25e1e1",
+              "date": "12-25",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v2.11 旁路放行 priceai.cc：新增 bypass-priceai（DOMAIN-SUFFIX,priceai.cc → 三毛机场）",
+              "items": [
+                "Rushiera",
+                "c25e1e164c"
+              ],
+              "status": "done",
+              "evidence": "git c25e1e1"
             }
           ]
         }
