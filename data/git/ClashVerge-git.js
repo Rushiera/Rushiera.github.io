@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "37 次提交 · 2026-11 → 2026-12",
-    "ver": "c25e1e1",
+    "sub": "38 次提交 · 2026-11 → 2026-12",
+    "ver": "32e8beb",
     "updated": "2026-12-25",
     "contract": {
       "views": [
@@ -553,6 +553,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c25e1e1"
+            },
+            {
+              "v": "32e8beb",
+              "date": "12-25",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v2.12 旁路放行 chatgpt.com（bypass-chatgpt：chatgpt.com + chat.openai.com 两后缀）",
+              "items": [
+                "Rushiera",
+                "32e8beb2fe"
+              ],
+              "status": "done",
+              "evidence": "git 32e8beb"
             }
           ]
         }
