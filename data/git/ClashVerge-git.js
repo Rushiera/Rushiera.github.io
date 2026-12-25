@@ -4,7 +4,7 @@ window.ARCH = {
     "title": "ClashVerge 提交时间线",
     "sub": "36 次提交 · 2026-11 → 2026-12",
     "ver": "8240cd4",
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "contract": {
       "views": [
         "git"
