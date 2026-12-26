@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "92 次提交 · 2026-11 → 2026-12",
-    "ver": "6e65a27",
+    "sub": "93 次提交 · 2026-11 → 2026-12",
+    "ver": "ba7dbd4",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1268,6 +1268,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 6e65a27"
+            },
+            {
+              "v": "ba7dbd4",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "Rushiera 0.36.9 模型指纹：删本地参照 + 公开参照匹配 top5（只存 runs）",
+              "items": [
+                "Rushiera",
+                "ba7dbd4fde"
+              ],
+              "status": "done",
+              "evidence": "git ba7dbd4"
             }
           ]
         }
