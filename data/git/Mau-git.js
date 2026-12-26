@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "87 次提交 · 2026-11 → 2026-12",
-    "ver": "84e5fce",
+    "sub": "88 次提交 · 2026-11 → 2026-12",
+    "ver": "fc9303e",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1203,6 +1203,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 84e5fce"
+            },
+            {
+              "v": "fc9303e",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 模型指纹面板：单 token 输出分布指纹（arXiv:2607.10252）· 会话页按钮 + 七端点 + 11 模型内置参照",
+              "items": [
+                "Rushiera",
+                "fc9303e8c5"
+              ],
+              "status": "done",
+              "evidence": "git fc9303e"
             }
           ]
         }
