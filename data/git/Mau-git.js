@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "110 次提交 · 2026-11 → 2026-12",
-    "ver": "9cdbc5a",
+    "sub": "111 次提交 · 2026-11 → 2026-12",
+    "ver": "218846e",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1502,6 +1502,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 9cdbc5a"
+            },
+            {
+              "v": "218846e",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 codex-app 工具包补 update_plan / web_search（含 functions__exec 回调桥）",
+              "items": [
+                "Rushiera",
+                "218846ec80"
+              ],
+              "status": "done",
+              "evidence": "git 218846e"
             }
           ]
         }
