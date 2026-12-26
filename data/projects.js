@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-26 21:34",
+ "generatedAt": "2026-12-26 22:04",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 1,
   "todoZone": 1,
   "active": 2,
-  "versions": 1640
+  "versions": 1644
  },
  "items": [
   {
@@ -197,7 +197,7 @@ window.PROJECTS = {
    "pid": "KkFetch",
    "layer": "tool",
    "type": "外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
-   "version": "v0.44.7",
+   "version": "v0.44.8",
    "worker": "Coder",
    "jobs": [
     "CSharp",
@@ -208,8 +208,8 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "2026-09-25",
-   "todo": 8,
-   "changelog": 60,
+   "todo": 10,
+   "changelog": 61,
    "purpose": "人在浏览器内",
    "archived": false
   },
@@ -260,7 +260,7 @@ window.PROJECTS = {
    "pid": "Mau",
    "layer": "host",
    "type": "唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
-   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:10 · incr · L3挂载改名 + 四档新名（0 无：不携带）+ 基础挂载列 + 前文方案池（Mau默认 / 新建）），见 `CHANGELOG.md` 首行）",
+   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:55 · incr · 配置页前文方案池 → 运行模式「基础挂载」下拉即时同步），见 `CHANGELOG.md` 首行）",
    "worker": "Coder",
    "jobs": [
     "Mau",
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 35,
-   "changelog": 109,
+   "changelog": 112,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },

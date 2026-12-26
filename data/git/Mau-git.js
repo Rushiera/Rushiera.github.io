@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "99 次提交 · 2026-11 → 2026-12",
-    "ver": "ae21436",
+    "sub": "102 次提交 · 2026-11 → 2026-12",
+    "ver": "47d2a98",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1359,6 +1359,45 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git ae21436"
+            },
+            {
+              "v": "291765d",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 会话页运行模式小窗：加 L3挂载 / 基础挂载（上栏 change 即提交 · 下栏编辑框含两列 · api-role 带 baseMountId）",
+              "items": [
+                "Rushiera",
+                "291765d8c1"
+              ],
+              "status": "done",
+              "evidence": "git 291765d"
+            },
+            {
+              "v": "00bd496",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 配置页前文方案池 → 运行模式「基础挂载」下拉即时同步（setInjectProfiles 单一写入点 + loadTplProfiles 同步 + 1 vitest 例）",
+              "items": [
+                "Rushiera",
+                "00bd49679c"
+              ],
+              "status": "done",
+              "evidence": "git 00bd496"
+            },
+            {
+              "v": "47d2a98",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 工具包按钮删 + 只看回复视图一行工具包（只显加载包名）",
+              "items": [
+                "Rushiera",
+                "47d2a98006"
+              ],
+              "status": "done",
+              "evidence": "git 47d2a98"
             }
           ]
         }

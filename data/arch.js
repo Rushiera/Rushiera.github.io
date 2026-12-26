@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:10 · incr · L3挂载改名 + 四档新名（0 无：不携带）+ 基础挂载列 + 前文方案池（Mau默认 / 新建）），见 `CHANGELOG.md` 首行） · 待办 35",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:55 · incr · 配置页前文方案池 → 运行模式「基础挂载」下拉即时同步），见 `CHANGELOG.md` 首行） · 待办 35",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -297,7 +297,7 @@ window.ARCH = {
         "CSharp",
         "KkFetch"
        ],
-       "note": "v0.44.7 · 待办 8",
+       "note": "v0.44.8 · 待办 10",
        "evidence": "Project/KkFetch/project.md"
       },
       {
@@ -382,7 +382,7 @@ window.ARCH = {
        "lane": "host",
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
-        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:10 · incr · L3挂载改名 + 四档新名（0 无：不携带）+ 基础挂载列 + 前文方案池（Mau默认 / 新建）），见 `CHANGELOG.md` 首行）",
+        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:55 · incr · 配置页前文方案池 → 运行模式「基础挂载」下拉即时同步），见 `CHANGELOG.md` 首行）",
         "待办 35"
        ],
        "status": "partial",
@@ -408,8 +408,8 @@ window.ARCH = {
        "lane": "tool",
        "title": "KkFetch · 外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
        "items": [
-        "v0.44.7",
-        "待办 8"
+        "v0.44.8",
+        "待办 10"
        ],
        "status": "partial",
        "evidence": "Project/KkFetch/project.md"
