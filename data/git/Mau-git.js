@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "89 次提交 · 2026-11 → 2026-12",
-    "ver": "ee02d55",
+    "sub": "91 次提交 · 2026-11 → 2026-12",
+    "ver": "5a05efb",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1229,6 +1229,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git ee02d55"
+            },
+            {
+              "v": "02fdb10",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 内置指纹参照库 11→172 模型：dreamor/llm-fingerprint 快照 + tools/fpgen 转换器",
+              "items": [
+                "Rushiera",
+                "02fdb10d8a"
+              ],
+              "status": "done",
+              "evidence": "git 02fdb10"
+            },
+            {
+              "v": "5a05efb",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式：配置页运行模式池（端点+模型+思考）+ 会话页现用运行模式标签",
+              "items": [
+                "Rushiera",
+                "5a05efb34f"
+              ],
+              "status": "done",
+              "evidence": "git 5a05efb"
             }
           ]
         }
