@@ -4,7 +4,7 @@ window.ARCH = {
   "title": "Rushiera",
   "sub": "18 个项目 · 5 层 · 按工程域划分",
   "ver": "v1",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "roleLabels": true,
   "fit": "width"
  },
@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 22:57 · incr · 受控根热更新（保存 / 申请立即生效）+ 受控根外地址受理渠道（POST /api/v1/workspace/request）· 23:07 前端同源 · 挂载动作不带旧注入报告档位（不改写模式档位）），见 `CHANGELOG.md` 首行） · 待办 35",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 23:57 · incr · 配置页运行模式「项目挂载」列（none / project / l2job / full）+ 空会话自动新会话（Apply / api-role toggle / 模式池与方案池写面）· 上一轮 22:57 起 受控根热更新 + 受控根外地址受理渠道 · 挂载动作不带旧注入报告档位），见 `CHANGELOG.md` 首行） · 待办 35",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -382,7 +382,7 @@ window.ARCH = {
        "lane": "host",
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
-        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 22:57 · incr · 受控根热更新（保存 / 申请立即生效）+ 受控根外地址受理渠道（POST /api/v1/workspace/request）· 23:07 前端同源 · 挂载动作不带旧注入报告档位（不改写模式档位）），见 `CHANGELOG.md` 首行）",
+        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 23:57 · incr · 配置页运行模式「项目挂载」列（none / project / l2job / full）+ 空会话自动新会话（Apply / api-role toggle / 模式池与方案池写面）· 上一轮 22:57 起 受控根热更新 + 受控根外地址受理渠道 · 挂载动作不带旧注入报告档位），见 `CHANGELOG.md` 首行）",
         "待办 35"
        ],
        "status": "partial",

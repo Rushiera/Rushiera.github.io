@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "108 次提交 · 2026-11 → 2026-12",
-    "ver": "ff307a8",
+    "sub": "109 次提交 · 2026-11 → 2026-12",
+    "ver": "0b602b2",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1476,6 +1476,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git ff307a8"
+            },
+            {
+              "v": "0b602b2",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 配置页运行模式「项目挂载」列（none/project/l2job/full）+ 空会话自动新会话（空会话改配置即 session.new）",
+              "items": [
+                "Rushiera",
+                "0b602b2086"
+              ],
+              "status": "done",
+              "evidence": "git 0b602b2"
             }
           ]
         }
