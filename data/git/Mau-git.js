@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "98 次提交 · 2026-11 → 2026-12",
-    "ver": "ece87f2",
+    "sub": "99 次提交 · 2026-11 → 2026-12",
+    "ver": "ae21436",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1346,6 +1346,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git ece87f2"
+            },
+            {
+              "v": "ae21436",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式：L3挂载改名 + 四档新名（0 无：不携带）· 基础挂载列 + 前文方案池（Mau默认/新建）",
+              "items": [
+                "Rushiera",
+                "ae214369b3"
+              ],
+              "status": "done",
+              "evidence": "git ae21436"
             }
           ]
         }
