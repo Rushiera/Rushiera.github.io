@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "88 次提交 · 2026-11 → 2026-12",
-    "ver": "fc9303e",
+    "sub": "89 次提交 · 2026-11 → 2026-12",
+    "ver": "ee02d55",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1216,6 +1216,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git fc9303e"
+            },
+            {
+              "v": "ee02d55",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 模型指纹记录持久化：runs 落盘 + 跨窗口共享 + 最后一次测试（G51）",
+              "items": [
+                "Rushiera",
+                "ee02d55fa2"
+              ],
+              "status": "done",
+              "evidence": "git ee02d55"
             }
           ]
         }
