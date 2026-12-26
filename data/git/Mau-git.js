@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "95 次提交 · 2026-11 → 2026-12",
-    "ver": "32686e1",
+    "sub": "98 次提交 · 2026-11 → 2026-12",
+    "ver": "ece87f2",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1307,6 +1307,45 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 32686e1"
+            },
+            {
+              "v": "53d9077",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式：小窗删文案 + 三控件改动即应用 · 配置页端点下拉 + 测试报告设为运行模式 · hidden llm.reasoning_effort/mount.level + 挂载档位打包进运行模式",
+              "items": [
+                "Rushiera",
+                "53d90774c8"
+              ],
+              "status": "done",
+              "evidence": "git 53d9077"
+            },
+            {
+              "v": "3764575",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式标签：本猫独立态（非备用）换色（紫 --ch-identity · 备用优先）",
+              "items": [
+                "Rushiera",
+                "3764575548"
+              ],
+              "status": "done",
+              "evidence": "git 3764575"
+            },
+            {
+              "v": "ece87f2",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 模型指纹面板：去端点/模型选择 → 运行模式列表 + 每模式「跑」按钮",
+              "items": [
+                "Rushiera",
+                "ece87f2518"
+              ],
+              "status": "done",
+              "evidence": "git ece87f2"
             }
           ]
         }
