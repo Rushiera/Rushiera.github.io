@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "91 次提交 · 2026-11 → 2026-12",
-    "ver": "5a05efb",
+    "sub": "92 次提交 · 2026-11 → 2026-12",
+    "ver": "6e65a27",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1255,6 +1255,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 5a05efb"
+            },
+            {
+              "v": "6e65a27",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式精修：会话页标签精简 + 右键两栏小窗（本猫调整/默认模式快速配置）· 空提交复制默认 · 自填API端点别名 · 去类型模型 + 测试报告绑定模型下拉",
+              "items": [
+                "Rushiera",
+                "6e65a27b14"
+              ],
+              "status": "done",
+              "evidence": "git 6e65a27"
             }
           ]
         }
