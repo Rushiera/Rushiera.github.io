@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "19 次提交 · 2026-11 → 2026-12",
-    "ver": "6930500",
+    "sub": "20 次提交 · 2026-11 → 2026-12",
+    "ver": "c8ad99f",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -319,6 +319,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 6930500"
+            },
+            {
+              "v": "c8ad99f",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.12 面板 auto-dl 块「详细」按钮 + /api/gofile/detail（未访问逐链接文件清单快照）",
+              "items": [
+                "Rushiera",
+                "c8ad99f50e"
+              ],
+              "status": "done",
+              "evidence": "git c8ad99f"
             }
           ]
         }
