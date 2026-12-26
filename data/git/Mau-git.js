@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "93 次提交 · 2026-11 → 2026-12",
-    "ver": "ba7dbd4",
+    "sub": "94 次提交 · 2026-11 → 2026-12",
+    "ver": "657a123",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1281,6 +1281,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git ba7dbd4"
+            },
+            {
+              "v": "657a123",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式小窗：下栏全量模式（设默认/备用/本猫用此方案/行内编辑）+ 上栏 跟随/独立 一键还原",
+              "items": [
+                "Rushiera",
+                "657a123506"
+              ],
+              "status": "done",
+              "evidence": "git 657a123"
             }
           ]
         }
