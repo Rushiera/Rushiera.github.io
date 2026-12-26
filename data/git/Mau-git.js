@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "105 次提交 · 2026-11 → 2026-12",
-    "ver": "3fb850b",
+    "sub": "108 次提交 · 2026-11 → 2026-12",
+    "ver": "ff307a8",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1437,6 +1437,45 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 3fb850b"
+            },
+            {
+              "v": "da7c7c1",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 L3挂载档位唯一归属运行模式（模式档不再被每猫显式 projectMountLevel 压制 · 显式切档写生效模式 · bug②）",
+              "items": [
+                "Rushiera",
+                "da7c7c13fd"
+              ],
+              "status": "done",
+              "evidence": "git da7c7c1"
+            },
+            {
+              "v": "4affb39",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 受控根热更新（保存/申请立即生效不重启）+ 受控根外地址受理渠道（POST /api/v1/workspace/request · 最小化申请提示）",
+              "items": [
+                "Rushiera",
+                "4affb39964"
+              ],
+              "status": "done",
+              "evidence": "git 4affb39"
+            },
+            {
+              "v": "ff307a8",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 挂载动作不再携带注入报告旧档位（选择项目 / 取消挂载不带 level——按生效模式 L3挂载 走，不改写模式档位）",
+              "items": [
+                "Rushiera",
+                "ff307a8e25"
+              ],
+              "status": "done",
+              "evidence": "git ff307a8"
             }
           ]
         }

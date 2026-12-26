@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-26 22:34",
+ "generatedAt": "2026-12-26 23:05",
  "public": true,
  "count": 18,
  "stats": {
-  "focus": 1,
-  "todoZone": 1,
-  "active": 2,
-  "versions": 1647
+  "focus": 2,
+  "todoZone": 2,
+  "active": 4,
+  "versions": 1653
  },
  "items": [
   {
@@ -208,8 +208,8 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "2026-09-25",
-   "todo": 10,
-   "changelog": 61,
+   "todo": 12,
+   "changelog": 64,
    "purpose": "人在浏览器内",
    "archived": false
   },
@@ -260,7 +260,7 @@ window.PROJECTS = {
    "pid": "Mau",
    "layer": "host",
    "type": "唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
-   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 22:12 · incr · 注入面按生效运行模式（切备用后新会话 基础挂载 / L3挂载 跟备用模式）+ 只看回复工具包下拉 / Mau CLI 改名），见 `CHANGELOG.md` 首行）",
+   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 22:57 · incr · 受控根热更新（保存 / 申请立即生效）+ 受控根外地址受理渠道（POST /api/v1/workspace/request）· 23:07 前端同源 · 挂载动作不带旧注入报告档位（不改写模式档位）），见 `CHANGELOG.md` 首行）",
    "worker": "Coder",
    "jobs": [
     "Mau",
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 35,
-   "changelog": 115,
+   "changelog": 118,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },

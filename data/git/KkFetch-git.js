@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "18 次提交 · 2026-11 → 2026-12",
-    "ver": "5d09380",
+    "sub": "19 次提交 · 2026-11 → 2026-12",
+    "ver": "6930500",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -306,6 +306,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 5d09380"
+            },
+            {
+              "v": "6930500",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.11 面板 auto-dl 块：探明统计 ≤4G/>4G/未解析 · /api/gofile/stats",
+              "items": [
+                "Rushiera",
+                "6930500253"
+              ],
+              "status": "done",
+              "evidence": "git 6930500"
             }
           ]
         }
