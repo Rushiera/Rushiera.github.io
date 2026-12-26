@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:55 · incr · 配置页前文方案池 → 运行模式「基础挂载」下拉即时同步），见 `CHANGELOG.md` 首行） · 待办 35",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 22:12 · incr · 注入面按生效运行模式（切备用后新会话 基础挂载 / L3挂载 跟备用模式）+ 只看回复工具包下拉 / Mau CLI 改名），见 `CHANGELOG.md` 首行） · 待办 35",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -382,7 +382,7 @@ window.ARCH = {
        "lane": "host",
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
-        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 21:55 · incr · 配置页前文方案池 → 运行模式「基础挂载」下拉即时同步），见 `CHANGELOG.md` 首行）",
+        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 22:12 · incr · 注入面按生效运行模式（切备用后新会话 基础挂载 / L3挂载 跟备用模式）+ 只看回复工具包下拉 / Mau CLI 改名），见 `CHANGELOG.md` 首行）",
         "待办 35"
        ],
        "status": "partial",

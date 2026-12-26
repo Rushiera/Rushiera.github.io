@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "16 次提交 · 2026-11 → 2026-12",
-    "ver": "c8fc8f6",
+    "sub": "18 次提交 · 2026-11 → 2026-12",
+    "ver": "5d09380",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -280,6 +280,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c8fc8f6"
+            },
+            {
+              "v": "66862ee",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.9 gofile 自动下载 auto_gofile.py：≤4GiB 放行 · 兜不住不标访问",
+              "items": [
+                "Rushiera",
+                "66862ee1d9"
+              ],
+              "status": "done",
+              "evidence": "git 66862ee"
+            },
+            {
+              "v": "5d09380",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.10 面板：链接表上方自动下载块（状态 / 速度 / 线程 1 串行）",
+              "items": [
+                "Rushiera",
+                "5d093802a6"
+              ],
+              "status": "done",
+              "evidence": "git 5d09380"
             }
           ]
         }

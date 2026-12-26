@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "102 次提交 · 2026-11 → 2026-12",
-    "ver": "47d2a98",
+    "sub": "105 次提交 · 2026-11 → 2026-12",
+    "ver": "3fb850b",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1398,6 +1398,45 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 47d2a98"
+            },
+            {
+              "v": "a1f810d",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 只看回复工具包一行改下拉可选 + mau 模式改名 Mau CLI",
+              "items": [
+                "Rushiera",
+                "a1f810d719"
+              ],
+              "status": "done",
+              "evidence": "git a1f810d"
+            },
+            {
+              "v": "ebc08f8",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入面按生效运行模式（切备用后新会话 基础挂载 / L3挂载 跟备用模式 · ResolveMountLevelForMode + ResolveBaseMountIdForMode + ModeStore 接线 + 2 新测）",
+              "items": [
+                "Rushiera",
+                "ebc08f8dab"
+              ],
+              "status": "done",
+              "evidence": "git ebc08f8"
+            },
+            {
+              "v": "3fb850b",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 修：只看回复工具包行仅新载荷渲染 · 下拉补拉共享一次（挂载档位 4 例恢复绿）",
+              "items": [
+                "Rushiera",
+                "3fb850bac6"
+              ],
+              "status": "done",
+              "evidence": "git 3fb850b"
             }
           ]
         }
