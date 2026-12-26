@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "109 次提交 · 2026-11 → 2026-12",
-    "ver": "0b602b2",
+    "sub": "110 次提交 · 2026-11 → 2026-12",
+    "ver": "9cdbc5a",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1489,6 +1489,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 0b602b2"
+            },
+            {
+              "v": "9cdbc5a",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 注入面实时刷新：Base / Base_e 进了前文的文件变动 → 下一请求生效（不点新会话）",
+              "items": [
+                "Rushiera",
+                "9cdbc5acc6"
+              ],
+              "status": "done",
+              "evidence": "git 9cdbc5a"
             }
           ]
         }
