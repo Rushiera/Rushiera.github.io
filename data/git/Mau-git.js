@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "94 次提交 · 2026-11 → 2026-12",
-    "ver": "657a123",
+    "sub": "95 次提交 · 2026-11 → 2026-12",
+    "ver": "32686e1",
     "updated": "2026-12-26",
     "contract": {
       "views": [
@@ -1294,6 +1294,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 657a123"
+            },
+            {
+              "v": "32686e1",
+              "date": "12-26",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 模型指纹：换测试方式 → Dubias 整数序列指纹（3 道挑战 + 89 模型公开库 · 删单 token 16 格）",
+              "items": [
+                "Rushiera",
+                "32686e15a0"
+              ],
+              "status": "done",
+              "evidence": "git 32686e1"
             }
           ]
         }
