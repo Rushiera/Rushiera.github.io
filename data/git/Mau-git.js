@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "111 次提交 · 2026-11 → 2026-12",
-    "ver": "218846e",
+    "sub": "112 次提交 · 2026-11 → 2026-12",
+    "ver": "a487a97",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1515,6 +1515,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 218846e"
+            },
+            {
+              "v": "a487a97",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 会话快照 v1（sessions_ctx 30s <cat>_<时戳>.json · 指纹跳过）· 归档页 · fork 还原（身份原值）",
+              "items": [
+                "Rushiera",
+                "a487a976dd"
+              ],
+              "status": "done",
+              "evidence": "git a487a97"
             }
           ]
         }
