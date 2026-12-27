@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "119 次提交 · 2026-11 → 2026-12",
-    "ver": "b90718c",
+    "sub": "120 次提交 · 2026-11 → 2026-12",
+    "ver": "c2f5601",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1619,6 +1619,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git b90718c"
+            },
+            {
+              "v": "c2f5601",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 修：项目挂载回执带 level——注入报告档位按宿主实际档位落（不拿旧注入报告 levelNow 当结果）",
+              "items": [
+                "Rushiera",
+                "c2f560180b"
+              ],
+              "status": "done",
+              "evidence": "git c2f5601"
             }
           ]
         }
