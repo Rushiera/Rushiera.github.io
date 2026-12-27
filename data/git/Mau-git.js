@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "120 次提交 · 2026-11 → 2026-12",
-    "ver": "c2f5601",
+    "sub": "121 次提交 · 2026-11 → 2026-12",
+    "ver": "71227c6",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1632,6 +1632,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c2f5601"
+            },
+            {
+              "v": "71227c6",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 GoCat 十件（A478–A480）：go-info/go-list/go-read/go-find-ref/go-patch/go-check（go/parser 读写面）+ go-test race 参数 + go.cc 门禁",
+              "items": [
+                "Rushiera",
+                "71227c6ed5"
+              ],
+              "status": "done",
+              "evidence": "git 71227c6"
             }
           ]
         }
