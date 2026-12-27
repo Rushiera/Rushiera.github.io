@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "117 次提交 · 2026-11 → 2026-12",
-    "ver": "e5e4798",
+    "sub": "118 次提交 · 2026-11 → 2026-12",
+    "ver": "0368c74",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1593,6 +1593,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git e5e4798"
+            },
+            {
+              "v": "0368c74",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档页轮次 4：调用档全快照编号（#1=会话首请求 · 旧请求折叠）· 简易档改猫会话页气泡（md 渲染）",
+              "items": [
+                "Rushiera",
+                "0368c74404"
+              ],
+              "status": "done",
+              "evidence": "git 0368c74"
             }
           ]
         }

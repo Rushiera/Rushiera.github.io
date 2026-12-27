@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "27 次提交 · 2026-11 → 2026-12",
-    "ver": "100559f",
+    "sub": "29 次提交 · 2026-11 → 2026-12",
+    "ver": "f138366",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -423,6 +423,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 100559f"
+            },
+            {
+              "v": "c833093",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.19 大件拍板：download.dir → H:/KkFetchDl（D 余 192 GB 不够 405 GiB）",
+              "items": [
+                "Rushiera",
+                "c8330931cc"
+              ],
+              "status": "done",
+              "evidence": "git c833093"
+            },
+            {
+              "v": "f138366",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.20 大件撤回：download.dir 回 data/dl · 面板 auto-dl 块显示下载目录（#adl-dir）",
+              "items": [
+                "Rushiera",
+                "f1383660d1"
+              ],
+              "status": "done",
+              "evidence": "git f138366"
             }
           ]
         }
