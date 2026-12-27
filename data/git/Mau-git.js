@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "118 次提交 · 2026-11 → 2026-12",
-    "ver": "0368c74",
+    "sub": "119 次提交 · 2026-11 → 2026-12",
+    "ver": "b90718c",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1606,6 +1606,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 0368c74"
+            },
+            {
+              "v": "b90718c",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 工具包进运行模式（模式级 toolPack + 配置页列 + 会话页小窗）+ 注入报告重排（运行模式内/外两区）",
+              "items": [
+                "Rushiera",
+                "b90718c8d6"
+              ],
+              "status": "done",
+              "evidence": "git b90718c"
             }
           ]
         }

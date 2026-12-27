@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 13:12 · incr · 挂载解析对齐生效模式（preview / cat-config / 自报头 / automount）+ 空会话自动新会话按受影响猫过滤 + llm.reasoning_effort 退役 + 会话页运行模式右键项目挂载与顺序（思考→基础挂载→项目挂载→L3挂载）· 13:28 host 重启同步 schema hidden 项），见 `CHANGELOG.md` 首行） · 待办 35",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）），见 `CHANGELOG.md` 首行） · 待办 35",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -382,7 +382,7 @@ window.ARCH = {
        "lane": "host",
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
-        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 13:12 · incr · 挂载解析对齐生效模式（preview / cat-config / 自报头 / automount）+ 空会话自动新会话按受影响猫过滤 + llm.reasoning_effort 退役 + 会话页运行模式右键项目挂载与顺序（思考→基础挂载→项目挂载→L3挂载）· 13:28 host 重启同步 schema hidden 项），见 `CHANGELOG.md` 首行）",
+        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）），见 `CHANGELOG.md` 首行）",
         "待办 35"
        ],
        "status": "partial",
