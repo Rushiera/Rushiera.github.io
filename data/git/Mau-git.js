@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "112 次提交 · 2026-11 → 2026-12",
-    "ver": "a487a97",
+    "sub": "113 次提交 · 2026-11 → 2026-12",
+    "ver": "a6ac9eb",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1528,6 +1528,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git a487a97"
+            },
+            {
+              "v": "a6ac9eb",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档页美化 + 新归档 SSE 自动推（archive 话题）+ 查看方式切换（五档纯前端渲染）",
+              "items": [
+                "Rushiera",
+                "a6ac9eb520"
+              ],
+              "status": "done",
+              "evidence": "git a6ac9eb"
             }
           ]
         }
