@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "21 次提交 · 2026-11 → 2026-12",
-    "ver": "16d8253",
+    "sub": "23 次提交 · 2026-11 → 2026-12",
+    "ver": "ab74d45",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -345,6 +345,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 16d8253"
+            },
+            {
+              "v": "876ace3",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.14 面板自动下载块改版：统计卡 + 未访问逐条原因 + 进度条",
+              "items": [
+                "Rushiera",
+                "876ace3df3"
+              ],
+              "status": "done",
+              "evidence": "git 876ace3"
+            },
+            {
+              "v": "ab74d45",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.14 自动下载卡文案按 SITES 参数化（加盘零改渲染）",
+              "items": [
+                "Rushiera",
+                "ab74d4560d"
+              ],
+              "status": "done",
+              "evidence": "git ab74d45"
             }
           ]
         }
