@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "123 次提交 · 2026-11 → 2026-12",
-    "ver": "2efad92",
+    "sub": "125 次提交 · 2026-11 → 2026-12",
+    "ver": "9b7798e",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1671,6 +1671,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 2efad92"
+            },
+            {
+              "v": "b38eb55",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 DB 工具组 v2（A496–A498）：db-search 打分检索 + db-get/dbAdmin-* 按 ID（libs/stats/update/delete/reindex）+ 删 dbAdmin-create/drop + 前端工具卡与 db 面板（order + 删库）+ 嵌入底座（embed/vectorstore/bge_embed.py）",
+              "items": [
+                "Rushiera",
+                "b38eb55287"
+              ],
+              "status": "done",
+              "evidence": "git b38eb55"
+            },
+            {
+              "v": "9b7798e",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 DB 向量化接线（A499–A501）：db.embed.python/script/model_dir 三键 + office 注入 EmbeddingService + deploy 收集 models/（prepare 段4b + --models）",
+              "items": [
+                "Rushiera",
+                "9b7798ed7d"
+              ],
+              "status": "done",
+              "evidence": "git 9b7798e"
             }
           ]
         }
