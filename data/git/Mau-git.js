@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "113 次提交 · 2026-11 → 2026-12",
-    "ver": "a6ac9eb",
+    "sub": "115 次提交 · 2026-11 → 2026-12",
+    "ver": "c27d0ae",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1541,6 +1541,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git a6ac9eb"
+            },
+            {
+              "v": "86be0d1",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 挂载解析对齐生效模式 + 空会话过滤 + reasoning_effort 退役 + 会话页项目挂载",
+              "items": [
+                "Rushiera",
+                "86be0d1ea7"
+              ],
+              "status": "done",
+              "evidence": "git 86be0d1"
+            },
+            {
+              "v": "c27d0ae",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档页轮次 3：整行点击+列精简 · 详情头「还原会话(fork)」按钮 · 查看方式「消息序列(简易)」「消息序列(调用)」· snapshot/archive Go 单测",
+              "items": [
+                "Rushiera",
+                "c27d0ae104"
+              ],
+              "status": "done",
+              "evidence": "git c27d0ae"
             }
           ]
         }

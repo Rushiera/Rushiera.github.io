@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "25 次提交 · 2026-11 → 2026-12",
-    "ver": "88cd56b",
+    "sub": "27 次提交 · 2026-11 → 2026-12",
+    "ver": "100559f",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -397,6 +397,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 88cd56b"
+            },
+            {
+              "v": "ff64a92",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.17 五盘账本 stats/detail（mega/pixeldrain/buzzheavier/catbox）+ 合计>4GiB 口径 + 下载车道并行 + pixeldrain 下载",
+              "items": [
+                "Rushiera",
+                "ff64a92664"
+              ],
+              "status": "done",
+              "evidence": "git ff64a92"
+            },
+            {
+              "v": "100559f",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.18 mega 自动下载接入（MegaClient API+AES-CTR）· 自动标访问复核台账 · pixeldrain 403 退避（3 段）",
+              "items": [
+                "Rushiera",
+                "100559f508"
+              ],
+              "status": "done",
+              "evidence": "git 100559f"
             }
           ]
         }
