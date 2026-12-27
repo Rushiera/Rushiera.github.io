@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28 00:51",
+  "generatedAt": "2026-12-28 01:52",
   "public": true,
   "count": 18,
   "stats": {
-    "focus": 3,
-    "todoZone": 1,
-    "active": 4,
-    "versions": 1683
+    "focus": 2,
+    "todoZone": 3,
+    "active": 5,
+    "versions": 1684
   },
   "items": [
     {
@@ -124,7 +124,7 @@
       "pid": "ComfyDock",
       "layer": "tool",
       "type": "ComfyUI 本地",
-      "version": "v0.50",
+      "version": "v0.51",
       "worker": "Coder",
       "jobs": [
         "CSharp"
@@ -135,7 +135,7 @@
       ],
       "created": "2026-09-25",
       "todo": 64,
-      "changelog": 63,
+      "changelog": 64,
       "purpose": "运行形态",
       "archived": false
     },

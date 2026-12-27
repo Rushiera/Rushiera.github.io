@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ComfyDock",
     "title": "ComfyDock 提交时间线",
-    "sub": "42 次提交 · 2026-09 → 2026-12",
-    "ver": "8982680",
+    "sub": "43 次提交 · 2026-09 → 2026-12",
+    "ver": "5cddb8b",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -618,6 +618,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 8982680"
+            },
+            {
+              "v": "5cddb8b",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.51 SoVITS 对外 API + 参考音频路径去引号",
+              "items": [
+                "Rushiera",
+                "5cddb8b961"
+              ],
+              "status": "done",
+              "evidence": "git 5cddb8b"
             }
           ]
         }
