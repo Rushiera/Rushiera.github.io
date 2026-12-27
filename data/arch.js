@@ -91,7 +91,7 @@ window.ARCH = {
         "Go",
         "Git"
        ],
-       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）· 16:04 incr 修挂载回执带 level（注入报告档位按宿主实际档位落）· 18:24 incr GoCat 十件（go-info/list/read/find-ref/patch/check + go-test race + go.cc 门禁）），见 `CHANGELOG.md` 首行） · 待办 35",
+       "note": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）· 16:04 incr 修挂载回执带 level（注入报告档位按宿主实际档位落）· 18:24 incr GoCat 十件（go-info/list/read/find-ref/patch/check + go-test race + go.cc 门禁）· 00:15 incr A466 / A473-A474 · 00:33 incr A421 删 ww-events（WwCat 三件）），见 `CHANGELOG.md` 首行） · 待办 35",
        "evidence": "Project/Mau/project.md"
       },
       {
@@ -281,7 +281,7 @@ window.ARCH = {
         "Coder",
         "CSharp"
        ],
-       "note": "v0.49 · 待办 61",
+       "note": "v0.50 · 待办 64",
        "evidence": "Project/ComfyDock/project.md"
       },
       {
@@ -382,7 +382,7 @@ window.ARCH = {
        "lane": "host",
        "title": "Mau · 唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
        "items": [
-        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）· 16:04 incr 修挂载回执带 level（注入报告档位按宿主实际档位落）· 18:24 incr GoCat 十件（go-info/list/read/find-ref/patch/check + go-test race + go.cc 门禁）），见 `CHANGELOG.md` 首行）",
+        "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）· 16:04 incr 修挂载回执带 level（注入报告档位按宿主实际档位落）· 18:24 incr GoCat 十件（go-info/list/read/find-ref/patch/check + go-test race + go.cc 门禁）· 00:15 incr A466 / A473-A474 · 00:33 incr A421 删 ww-events（WwCat 三件）），见 `CHANGELOG.md` 首行）",
         "待办 35"
        ],
        "status": "partial",
@@ -395,8 +395,8 @@ window.ARCH = {
        "lane": "tool",
        "title": "ComfyDock · ComfyUI 本地",
        "items": [
-        "v0.49",
-        "待办 61"
+        "v0.50",
+        "待办 64"
        ],
        "status": "partial",
        "evidence": "Project/ComfyDock/project.md"

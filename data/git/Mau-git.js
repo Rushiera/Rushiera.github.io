@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "126 次提交 · 2026-11 → 2026-12",
-    "ver": "fe4176a",
+    "sub": "127 次提交 · 2026-11 → 2026-12",
+    "ver": "35d2ba9",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1710,6 +1710,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git fe4176a"
+            },
+            {
+              "v": "35d2ba9",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 A421 删 ww-events（WwCat 三件：state/whoami/act）",
+              "items": [
+                "Rushiera",
+                "35d2ba9069"
+              ],
+              "status": "done",
+              "evidence": "git 35d2ba9"
             }
           ]
         }

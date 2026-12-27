@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ComfyDock",
     "title": "ComfyDock 提交时间线",
-    "sub": "41 次提交 · 2026-09 → 2026-11",
-    "ver": "31641ab",
+    "sub": "42 次提交 · 2026-09 → 2026-12",
+    "ver": "8982680",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -605,6 +605,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 31641ab"
+            },
+            {
+              "v": "8982680",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.50: 本地生成新增第 7 个生成器 GPT-SoVITS v5（语音克隆）——自持 worker + C# 服务 + 面板页签 + 说明书",
+              "items": [
+                "Rushiera",
+                "898268065d"
+              ],
+              "status": "done",
+              "evidence": "git 8982680"
             }
           ]
         }

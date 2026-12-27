@@ -1,5 +1,5 @@
 window.GIT_TIMELINES = {
- "generatedAt": "2026-12-28 00:22",
+ "generatedAt": "2026-12-28 00:52",
  "public": true,
  "count": 16,
  "items": [
@@ -44,6 +44,16 @@ window.GIT_TIMELINES = {
    "source": "localgit"
   },
   {
+   "pid": "ComfyDock",
+   "shown": 42,
+   "total": 42,
+   "from": "2026-09",
+   "to": "2026-12",
+   "file": "ComfyDock-git.js",
+   "public": true,
+   "source": "repo"
+  },
+  {
    "pid": "KkFetch",
    "shown": 31,
    "total": 31,
@@ -55,8 +65,8 @@ window.GIT_TIMELINES = {
   },
   {
    "pid": "Mau",
-   "shown": 126,
-   "total": 126,
+   "shown": 127,
+   "total": 127,
    "from": "2026-11",
    "to": "2026-12",
    "file": "Mau-git.js",
@@ -70,16 +80,6 @@ window.GIT_TIMELINES = {
    "from": "2026-11",
    "to": "2026-11",
    "file": "ACS-git.js",
-   "public": true,
-   "source": "repo"
-  },
-  {
-   "pid": "ComfyDock",
-   "shown": 41,
-   "total": 41,
-   "from": "2026-09",
-   "to": "2026-11",
-   "file": "ComfyDock-git.js",
    "public": true,
    "source": "repo"
   },

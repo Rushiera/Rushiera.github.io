@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-28 00:21",
+ "generatedAt": "2026-12-28 00:51",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 3,
   "todoZone": 1,
   "active": 4,
-  "versions": 1680
+  "versions": 1683
  },
  "items": [
   {
@@ -124,7 +124,7 @@ window.PROJECTS = {
    "pid": "ComfyDock",
    "layer": "tool",
    "type": "ComfyUI 本地",
-   "version": "v0.49",
+   "version": "v0.50",
    "worker": "Coder",
    "jobs": [
     "CSharp"
@@ -134,8 +134,8 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "2026-09-25",
-   "todo": 61,
-   "changelog": 62,
+   "todo": 64,
+   "changelog": 63,
    "purpose": "运行形态",
    "archived": false
   },
@@ -260,7 +260,7 @@ window.PROJECTS = {
    "pid": "Mau",
    "layer": "host",
    "type": "唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
-   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）· 16:04 incr 修挂载回执带 level（注入报告档位按宿主实际档位落）· 18:24 incr GoCat 十件（go-info/list/read/find-ref/patch/check + go-test race + go.cc 门禁）），见 `CHANGELOG.md` 首行）",
+   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 15:35 · incr · 工具包进运行模式（模式级 toolPack + 配置页「工具包」列 + 会话页小窗 工具包）+ 注入报告重排两区（运行模式内 / 运行模式外 · 全部视图与只看回复视图同结构）· 16:04 incr 修挂载回执带 level（注入报告档位按宿主实际档位落）· 18:24 incr GoCat 十件（go-info/list/read/find-ref/patch/check + go-test race + go.cc 门禁）· 00:15 incr A466 / A473-A474 · 00:33 incr A421 删 ww-events（WwCat 三件）），见 `CHANGELOG.md` 首行）",
    "worker": "Coder",
    "jobs": [
     "Mau",
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 35,
-   "changelog": 133,
+   "changelog": 135,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },
