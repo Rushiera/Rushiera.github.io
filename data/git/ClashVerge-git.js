@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ClashVerge",
     "title": "ClashVerge 提交时间线",
-    "sub": "38 次提交 · 2026-11 → 2026-12",
-    "ver": "32e8beb",
+    "sub": "39 次提交 · 2026-11 → 2026-12",
+    "ver": "3ad416f",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -566,6 +566,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 32e8beb"
+            },
+            {
+              "v": "3ad416f",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v2.13 旁路放行 greasyfork.org（bypass-greasyfork：DOMAIN-SUFFIX,greasyfork.org → 三毛机场）",
+              "items": [
+                "Rushiera",
+                "3ad416f92d"
+              ],
+              "status": "done",
+              "evidence": "git 3ad416f"
             }
           ]
         }
