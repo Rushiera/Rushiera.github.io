@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "121 次提交 · 2026-11 → 2026-12",
-    "ver": "71227c6",
+    "sub": "122 次提交 · 2026-11 → 2026-12",
+    "ver": "f16e8c6",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1645,6 +1645,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 71227c6"
+            },
+            {
+              "v": "f16e8c6",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 py 工具组重建（A435–A477）：执行面 4（py-run / py-run-async / py-run-list / py-run-get）+ 书写面 8（pytools 常驻服务 op 转调）+ pytools_service.py 入仓",
+              "items": [
+                "Rushiera",
+                "f16e8c6334"
+              ],
+              "status": "done",
+              "evidence": "git f16e8c6"
             }
           ]
         }
