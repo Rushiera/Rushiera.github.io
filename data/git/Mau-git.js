@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "125 次提交 · 2026-11 → 2026-12",
-    "ver": "9b7798e",
+    "sub": "126 次提交 · 2026-11 → 2026-12",
+    "ver": "fe4176a",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1697,6 +1697,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 9b7798e"
+            },
+            {
+              "v": "fe4176a",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 A466 cat.cfg 字段规格表（展示/set/清单同源）+ 5 字段补齐 + 哨兵测试",
+              "items": [
+                "Rushiera",
+                "fe4176a993"
+              ],
+              "status": "done",
+              "evidence": "git fe4176a"
             }
           ]
         }
