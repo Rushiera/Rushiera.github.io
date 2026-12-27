@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "29 次提交 · 2026-11 → 2026-12",
-    "ver": "f138366",
+    "sub": "30 次提交 · 2026-11 → 2026-12",
+    "ver": "eb420ee",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -449,6 +449,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git f138366"
+            },
+            {
+              "v": "eb420ee",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.22 下载完成移入 data/dl/complete/（同名 (1) 起 · 判重含 complete）",
+              "items": [
+                "Rushiera",
+                "eb420ee675"
+              ],
+              "status": "done",
+              "evidence": "git eb420ee"
             }
           ]
         }
