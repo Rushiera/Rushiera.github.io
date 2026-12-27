@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "122 次提交 · 2026-11 → 2026-12",
-    "ver": "f16e8c6",
+    "sub": "123 次提交 · 2026-11 → 2026-12",
+    "ver": "2efad92",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1658,6 +1658,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git f16e8c6"
+            },
+            {
+              "v": "2efad92",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 差分筛选 1 类-C 小件 8 条：A482 maxOutputToken（端点级单次输出上限）+ A451 图片固化会话副本 + A413 fetest 退启动链 + A475/A476 text 计数修正 + A459 图片查看器（全页收集·←→·定位）+ A463/A464 cs-*（桥程序集 2.0.416 + 桥重建 + tools.cscat 描述）+ A471 text 二进制门与截断行号 + A462 text-replace regex $ 口径",
+              "items": [
+                "Rushiera",
+                "2efad9206e"
+              ],
+              "status": "done",
+              "evidence": "git 2efad92"
             }
           ]
         }
