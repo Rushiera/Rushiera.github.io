@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-27 13:14",
+ "generatedAt": "2026-12-27 13:44",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 2,
   "todoZone": 2,
   "active": 4,
-  "versions": 1664
+  "versions": 1666
  },
  "items": [
   {
@@ -208,7 +208,7 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "2026-09-25",
-   "todo": 13,
+   "todo": 12,
    "changelog": 71,
    "purpose": "人在浏览器内",
    "archived": false
@@ -260,7 +260,7 @@ window.PROJECTS = {
    "pid": "Mau",
    "layer": "host",
    "type": "唯一正用仓库——Go CAT5 主仓（Mau-Go + CatHome5 共仓；202…",
-   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-26 23:57 · incr · 配置页运行模式「项目挂载」列（none / project / l2job / full）+ 空会话自动新会话（Apply / api-role toggle / 模式池与方案池写面）· 上一轮 22:57 起 受控根热更新 + 受控根外地址受理渠道 · 挂载动作不带旧注入报告档位），见 `CHANGELOG.md` 首行）",
+   "version": "0.36.9（`version.txt` 单点；运行区 0.36.9 已部署（2026-12-27 13:12 · incr · 挂载解析对齐生效模式（preview / cat-config / 自报头 / automount）+ 空会话自动新会话按受影响猫过滤 + llm.reasoning_effort 退役 + 会话页运行模式右键项目挂载与顺序（思考→基础挂载→项目挂载→L3挂载）· 13:28 host 重启同步 schema hidden 项），见 `CHANGELOG.md` 首行）",
    "worker": "Coder",
    "jobs": [
     "Mau",
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 35,
-   "changelog": 122,
+   "changelog": 124,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },

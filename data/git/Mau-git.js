@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "115 次提交 · 2026-11 → 2026-12",
-    "ver": "c27d0ae",
+    "sub": "117 次提交 · 2026-11 → 2026-12",
+    "ver": "e5e4798",
     "updated": "2026-12-27",
     "contract": {
       "views": [
@@ -1567,6 +1567,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git c27d0ae"
+            },
+            {
+              "v": "94dccb5",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档页「消息序列(调用)」改按上游 request 计数（一次 assistant 消息 + 其后 tool 回执 = 一块）· 本回合起点取 view.jsonl 末条 user · 轮记账 RoundRequests",
+              "items": [
+                "Rushiera",
+                "94dccb5699"
+              ],
+              "status": "done",
+              "evidence": "git 94dccb5"
+            },
+            {
+              "v": "e5e4798",
+              "date": "12-27",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档列表加「调用」列（本回合向 LLM 的请求数）：archive/list 带 requests · 表头 6 列",
+              "items": [
+                "Rushiera",
+                "e5e47985f1"
+              ],
+              "status": "done",
+              "evidence": "git e5e4798"
             }
           ]
         }
