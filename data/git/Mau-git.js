@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "127 次提交 · 2026-11 → 2026-12",
-    "ver": "35d2ba9",
+    "sub": "132 次提交 · 2026-11 → 2026-12",
+    "ver": "b1a6c1d",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1723,6 +1723,71 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 35d2ba9"
+            },
+            {
+              "v": "7c6e595",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入报告紫区：基础挂载/项目挂载下拉 + 项目挂载大小",
+              "items": [
+                "Rushiera",
+                "7c6e595707"
+              ],
+              "status": "done",
+              "evidence": "git 7c6e595"
+            },
+            {
+              "v": "b5438a2",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入报告紫区：基础挂载选项带大小+未设置底 · 项目挂载选项带档位大小 · 紫区一行比例布局",
+              "items": [
+                "Rushiera",
+                "b5438a295b"
+              ],
+              "status": "done",
+              "evidence": "git b5438a2"
+            },
+            {
+              "v": "4635a04",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入报告紫区：L3挂载改下拉（选项带大小）+ 紫区一行 CSS 修",
+              "items": [
+                "Rushiera",
+                "4635a0425c"
+              ],
+              "status": "done",
+              "evidence": "git 4635a04"
+            },
+            {
+              "v": "4db1901",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入报告紫区：改动即本猫用此方案（api-mode/cat）· 右上运行模式框转独立",
+              "items": [
+                "Rushiera",
+                "4db19016b9"
+              ],
+              "status": "done",
+              "evidence": "git 4db1901"
+            },
+            {
+              "v": "b1a6c1d",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 frontend-version 909（vitest 全量复跑）",
+              "items": [
+                "Rushiera",
+                "b1a6c1d8be"
+              ],
+              "status": "done",
+              "evidence": "git b1a6c1d"
             }
           ]
         }
