@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "137 次提交 · 2026-11 → 2026-12",
-    "ver": "dc73d8a",
+    "sub": "138 次提交 · 2026-11 → 2026-12",
+    "ver": "3e1d5c3",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1853,6 +1853,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git dc73d8a"
+            },
+            {
+              "v": "3e1d5c3",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 运行模式内区头第一排：运行模式（端点）/ 当前模型 两个下拉（立即生效，替代 modeLabel 纯文本）+ 消息自动挂载「上工 X」改 session.reapply",
+              "items": [
+                "Rushiera",
+                "3e1d5c30cd"
+              ],
+              "status": "done",
+              "evidence": "git 3e1d5c3"
             }
           ]
         }
