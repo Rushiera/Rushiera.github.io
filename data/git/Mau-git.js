@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "135 次提交 · 2026-11 → 2026-12",
-    "ver": "bf45879",
+    "sub": "136 次提交 · 2026-11 → 2026-12",
+    "ver": "a8ad087",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1827,6 +1827,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git bf45879"
+            },
+            {
+              "v": "a8ad087",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入报告紫区：还原默认按钮（区头最右 · 有修改才出现 · 点击清本猫独立回跟随 + 紫区重画）",
+              "items": [
+                "Rushiera",
+                "a8ad087d28"
+              ],
+              "status": "done",
+              "evidence": "git a8ad087"
             }
           ]
         }
