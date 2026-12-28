@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "136 次提交 · 2026-11 → 2026-12",
-    "ver": "a8ad087",
+    "sub": "137 次提交 · 2026-11 → 2026-12",
+    "ver": "dc73d8a",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1840,6 +1840,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git a8ad087"
+            },
+            {
+              "v": "dc73d8a",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 空会话就地换注入面（不再新建会话）+ 运行模式内「已修改，新会话生效」+ 立刻生效按钮（POST /api/v1/session/reapply）",
+              "items": [
+                "Rushiera",
+                "dc73d8a2d3"
+              ],
+              "status": "done",
+              "evidence": "git dc73d8a"
             }
           ]
         }
