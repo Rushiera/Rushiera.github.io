@@ -281,7 +281,7 @@ window.ARCH = {
         "Coder",
         "CSharp"
        ],
-       "note": "v0.51 · 待办 65",
+       "note": "v0.51 · 待办 66",
        "evidence": "Project/ComfyDock/project.md"
       },
       {
@@ -396,7 +396,7 @@ window.ARCH = {
        "title": "ComfyDock · ComfyUI 本地",
        "items": [
         "v0.51",
-        "待办 65"
+        "待办 66"
        ],
        "status": "partial",
        "evidence": "Project/ComfyDock/project.md"

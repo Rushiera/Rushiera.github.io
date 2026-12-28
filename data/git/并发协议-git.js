@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "并发协议",
     "title": "并发协议 提交时间线",
-    "sub": "93 次提交 · 2026-11 → 2026-12",
-    "ver": "3dd0fde",
+    "sub": "94 次提交 · 2026-11 → 2026-12",
+    "ver": "a18f699",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1281,6 +1281,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 3dd0fde"
+            },
+            {
+              "v": "a18f699",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.378 自动启动防无限拉起：连续两次拉起仍离线即上闩停手（等人查）",
+              "items": [
+                "Rushiera",
+                "a18f699b91"
+              ],
+              "status": "done",
+              "evidence": "git a18f699"
             }
           ]
         }

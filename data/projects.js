@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-28 13:29",
+ "generatedAt": "2026-12-28 13:59",
  "public": true,
  "count": 18,
  "stats": {
-  "focus": 0,
-  "todoZone": 5,
+  "focus": 1,
+  "todoZone": 4,
   "active": 5,
-  "versions": 1685
+  "versions": 1686
  },
  "items": [
   {
@@ -134,7 +134,7 @@ window.PROJECTS = {
     ".NET"
    ],
    "created": "2026-09-25",
-   "todo": 65,
+   "todo": 66,
    "changelog": 64,
    "purpose": "运行形态",
    "archived": false
@@ -353,7 +353,7 @@ window.PROJECTS = {
    ],
    "created": "",
    "todo": 50,
-   "changelog": 417,
+   "changelog": 418,
    "purpose": "两件事，一条主线：让自主推进有据可依。",
    "archived": false
   }
