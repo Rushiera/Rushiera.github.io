@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "31 次提交 · 2026-11 → 2026-12",
-    "ver": "bbb0c3a",
+    "sub": "32 次提交 · 2026-11 → 2026-12",
+    "ver": "983240e",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -475,6 +475,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git bbb0c3a"
+            },
+            {
+              "v": "983240e",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.23 面板自动下载：开始/暂停切换（setting 跨重启保留）+ 重试隔离 + 隔离统计卡 + /api/autodl/* + 进度 autodl_paused",
+              "items": [
+                "Rushiera",
+                "983240e4c0"
+              ],
+              "status": "done",
+              "evidence": "git 983240e"
             }
           ]
         }
