@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "132 次提交 · 2026-11 → 2026-12",
-    "ver": "b1a6c1d",
+    "sub": "133 次提交 · 2026-11 → 2026-12",
+    "ver": "a247659",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1788,6 +1788,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git b1a6c1d"
+            },
+            {
+              "v": "a247659",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 注入报告紫区：运行模式上移区头（副题右边）+ 行内空位放思考下拉（low/high/max · payload.thinking + modeLabel 回落）",
+              "items": [
+                "Rushiera",
+                "a247659837"
+              ],
+              "status": "done",
+              "evidence": "git a247659"
             }
           ]
         }
