@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "133 次提交 · 2026-11 → 2026-12",
-    "ver": "a247659",
+    "sub": "135 次提交 · 2026-11 → 2026-12",
+    "ver": "bf45879",
     "updated": "2026-12-28",
     "contract": {
       "views": [
@@ -1801,6 +1801,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git a247659"
+            },
+            {
+              "v": "8d252b7",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "Rushiera 0.36.9 修 TOOL_FORBIDDEN：生效运行模式切换后重算授权面（rebuildSpecsFor 全分支 applySessionAuth + admin.ReapplyCatCfg + modeauth 三写面）",
+              "items": [
+                "Rushiera",
+                "8d252b7f77"
+              ],
+              "status": "done",
+              "evidence": "git 8d252b7"
+            },
+            {
+              "v": "bf45879",
+              "date": "12-28",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "Rushiera 0.36.9 注入报告运行模式内下拉：成功不再弹「已设为 … —— 新会话生效」hint（五处 · 测试断言改空 · frontend-version 912）",
+              "items": [
+                "Rushiera",
+                "bf45879f71"
+              ],
+              "status": "done",
+              "evidence": "git bf45879"
             }
           ]
         }
