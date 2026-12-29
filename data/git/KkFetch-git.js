@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "35 次提交 · 2026-11 → 2026-12",
-    "ver": "9421fae",
+    "sub": "36 次提交 · 2026-11 → 2026-12",
+    "ver": "12d944a",
     "updated": "2026-12-29",
     "contract": {
       "views": [
@@ -527,6 +527,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 9421fae"
+            },
+            {
+              "v": "12d944a",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.26 再提及差量设计落盘（ccbp 档案 todo #27 · design §7.2）· 工程无代码改动",
+              "items": [
+                "Rushiera",
+                "12d944a13e"
+              ],
+              "status": "done",
+              "evidence": "git 12d944a"
             }
           ]
         }

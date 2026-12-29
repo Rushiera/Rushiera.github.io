@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-29 13:44",
+ "generatedAt": "2026-12-29 14:15",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 0,
   "todoZone": 5,
   "active": 5,
-  "versions": 1696
+  "versions": 1700
  },
  "items": [
   {
@@ -197,7 +197,7 @@ window.PROJECTS = {
    "pid": "KkFetch",
    "layer": "tool",
    "type": "外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
-   "version": "v0.44.25",
+   "version": "v0.44.26",
    "worker": "Coder",
    "jobs": [
     "CSharp",
@@ -209,7 +209,7 @@ window.PROJECTS = {
    ],
    "created": "2026-09-25",
    "todo": 11,
-   "changelog": 78,
+   "changelog": 80,
    "purpose": "人在浏览器内",
    "archived": false
   },
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 35,
-   "changelog": 143,
+   "changelog": 145,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },

@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "139 次提交 · 2026-11 → 2026-12",
-    "ver": "a813332",
+    "sub": "141 次提交 · 2026-11 → 2026-12",
+    "ver": "3e96a24",
     "updated": "2026-12-29",
     "contract": {
       "views": [
@@ -1879,6 +1879,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git a813332"
+            },
+            {
+              "v": "5c4c637",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 视觉独立验证顺带修：timeback 归档未接线（wireCatSession 接 Timeback.Archive + InfoSnapshot）",
+              "items": [
+                "Rushiera",
+                "5c4c637531"
+              ],
+              "status": "done",
+              "evidence": "git 5c4c637"
+            },
+            {
+              "v": "3e96a24",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 视觉用法描述写清：image-inject 域外常驻 vs timeback image_vision 域内回收 二选一（image-inject 描述 + timeback-start 描述 + image_vision 域卡）",
+              "items": [
+                "Rushiera",
+                "3e96a24dd5"
+              ],
+              "status": "done",
+              "evidence": "git 3e96a24"
             }
           ]
         }
