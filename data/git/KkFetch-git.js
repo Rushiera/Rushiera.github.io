@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "32 次提交 · 2026-11 → 2026-12",
-    "ver": "983240e",
+    "sub": "34 次提交 · 2026-11 → 2026-12",
+    "ver": "5a66d41",
     "updated": "2026-12-29",
     "contract": {
       "views": [
@@ -488,6 +488,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 983240e"
+            },
+            {
+              "v": "4cc1e3e",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.24 MEGA 多出口下载（egress_ports 端口池 · 509/慢口换口 Range 续传）+ 错误码单数字判读修复 + probe_all 一键探明",
+              "items": [
+                "Rushiera",
+                "4cc1e3e5af"
+              ],
+              "status": "done",
+              "evidence": "git 4cc1e3e"
+            },
+            {
+              "v": "5a66d41",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.24 MEGA 慢口阈值 2 MB/30 s · 端口池耗尽回落默认出口",
+              "items": [
+                "Rushiera",
+                "5a66d41473"
+              ],
+              "status": "done",
+              "evidence": "git 5a66d41"
             }
           ]
         }
