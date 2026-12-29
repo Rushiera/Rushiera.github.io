@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "34 次提交 · 2026-11 → 2026-12",
-    "ver": "5a66d41",
+    "sub": "35 次提交 · 2026-11 → 2026-12",
+    "ver": "9421fae",
     "updated": "2026-12-29",
     "contract": {
       "views": [
@@ -514,6 +514,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 5a66d41"
+            },
+            {
+              "v": "9421fae",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.44.25 buzzheavier 下载脚本 download.py（headed Chrome 过 CF → CDP 点下载 → complete → 标访问）",
+              "items": [
+                "Rushiera",
+                "9421fae616"
+              ],
+              "status": "done",
+              "evidence": "git 9421fae"
             }
           ]
         }

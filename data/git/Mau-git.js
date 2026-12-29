@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "138 次提交 · 2026-11 → 2026-12",
-    "ver": "3e1d5c3",
+    "sub": "139 次提交 · 2026-11 → 2026-12",
+    "ver": "a813332",
     "updated": "2026-12-29",
     "contract": {
       "views": [
@@ -1866,6 +1866,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 3e1d5c3"
+            },
+            {
+              "v": "a813332",
+              "date": "12-29",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "0.36.9 视觉重设计·减法：删独立视觉模型通道（image-analyze + vision.* + VisionService + 熔断/缩图）+ image-inject 放开域外 + 工具池 113→112",
+              "items": [
+                "Rushiera",
+                "a81333216b"
+              ],
+              "status": "done",
+              "evidence": "git a813332"
             }
           ]
         }
