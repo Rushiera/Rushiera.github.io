@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "141 次提交 · 2026-11 → 2026-12",
-    "ver": "3e96a24",
+    "sub": "142 次提交 · 2026-11 → 2026-12",
+    "ver": "8168f64",
     "updated": "2026-12-30",
     "contract": {
       "views": [
@@ -1905,6 +1905,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 3e96a24"
+            },
+            {
+              "v": "8168f64",
+              "date": "12-30",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 会话快照/归档取证轮：源码零改动（判定落 ccbp L3/Mau/F-推理现场，探针落 tools/CatTemp）",
+              "items": [
+                "Rushiera",
+                "8168f64316"
+              ],
+              "status": "done",
+              "evidence": "git 8168f64"
             }
           ]
         }
