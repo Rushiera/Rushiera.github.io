@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "144 次提交 · 2026-11 → 2026-12",
-    "ver": "00a9e22",
+    "sub": "145 次提交 · 2026-11 → 2026-12",
+    "ver": "fa7a284",
     "updated": "2026-12-30",
     "contract": {
       "views": [
@@ -1944,6 +1944,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 00a9e22"
+            },
+            {
+              "v": "fa7a284",
+              "date": "12-31",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档页派生读数世代一致：起点同代校验（view Timestamp vs msg CreatedAt）+ 无本回合返回 -1 + 轮级记账随新会话清零",
+              "items": [
+                "Rushiera",
+                "fa7a284dd8"
+              ],
+              "status": "done",
+              "evidence": "git fa7a284"
             }
           ]
         }
