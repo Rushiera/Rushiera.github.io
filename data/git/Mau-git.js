@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "145 次提交 · 2026-11 → 2026-12",
-    "ver": "fa7a284",
+    "sub": "146 次提交 · 2026-11 → 2026-12",
+    "ver": "7d2c76f",
     "updated": "2026-12-30",
     "contract": {
       "views": [
@@ -1957,6 +1957,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git fa7a284"
+            },
+            {
+              "v": "7d2c76f",
+              "date": "12-31",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 frontend-version 921（vitest 跑测自增）",
+              "items": [
+                "Rushiera",
+                "7d2c76f7ba"
+              ],
+              "status": "done",
+              "evidence": "git 7d2c76f"
             }
           ]
         }
