@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "142 次提交 · 2026-11 → 2026-12",
-    "ver": "8168f64",
+    "sub": "143 次提交 · 2026-11 → 2026-12",
+    "ver": "6f14559",
     "updated": "2026-12-30",
     "contract": {
       "views": [
@@ -1918,6 +1918,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 8168f64"
+            },
+            {
+              "v": "6f14559",
+              "date": "12-30",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 会话世代生命周期：点新会话=旧世代终点（停扫+终态存档+同秒去重+重建互斥）",
+              "items": [
+                "Rushiera",
+                "6f14559cad"
+              ],
+              "status": "done",
+              "evidence": "git 6f14559"
             }
           ]
         }
