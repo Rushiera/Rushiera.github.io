@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ApiSiteAnalyzer",
     "title": "ApiSiteAnalyzer 提交时间线",
-    "sub": "49 次提交 · 2026-10 → 2026-12",
-    "ver": "cd9549f",
+    "sub": "50 次提交 · 2026-10 → 2026-12",
+    "ver": "ceab2cb",
     "updated": "2026-12-30",
     "contract": {
       "views": [
@@ -709,6 +709,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git cd9549f"
+            },
+            {
+              "v": "ceab2cb",
+              "date": "12-30",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.26.4 第五十七轮（壳面）：账号页（原目标站点）每 API key 一账号一行 + 行旁可用模型（keyModels 逐 key 落盘）；代码在 gitignore 的 workbuddy-manager/ 内",
+              "items": [
+                "Rushiera",
+                "ceab2cbd15"
+              ],
+              "status": "done",
+              "evidence": "git ceab2cb"
             }
           ]
         }
