@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "143 次提交 · 2026-11 → 2026-12",
-    "ver": "6f14559",
+    "sub": "144 次提交 · 2026-11 → 2026-12",
+    "ver": "00a9e22",
     "updated": "2026-12-30",
     "contract": {
       "views": [
@@ -1931,6 +1931,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 6f14559"
+            },
+            {
+              "v": "00a9e22",
+              "date": "12-30",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 归档 fork 一致性：视图越界块丢弃 + session.json 对齐快照真值",
+              "items": [
+                "Rushiera",
+                "00a9e220a4"
+              ],
+              "status": "done",
+              "evidence": "git 00a9e22"
             }
           ]
         }
