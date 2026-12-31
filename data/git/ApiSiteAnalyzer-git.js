@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "ApiSiteAnalyzer",
     "title": "ApiSiteAnalyzer 提交时间线",
-    "sub": "50 次提交 · 2026-10 → 2026-12",
-    "ver": "ceab2cb",
+    "sub": "51 次提交 · 2026-10 → 2026-12",
+    "ver": "1542cf9",
     "updated": "2026-12-31",
     "contract": {
       "views": [
@@ -722,6 +722,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git ceab2cb"
+            },
+            {
+              "v": "1542cf9",
+              "date": "12-31",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.26.4 第七十六轮（壳面）：OCG 用量换算器改可填基准 + 一个 OCG 会员单位基准 + 已用真实开销 ¥；代码在 gitignore 的 workbuddy-manager/ 内",
+              "items": [
+                "Rushiera",
+                "1542cf9c5a"
+              ],
+              "status": "done",
+              "evidence": "git 1542cf9"
             }
           ]
         }
