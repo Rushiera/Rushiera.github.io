@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2026-12-31 13:11",
+ "generatedAt": "2026-12-31 14:12",
  "public": true,
  "count": 18,
  "stats": {
   "focus": 0,
   "todoZone": 5,
   "active": 5,
-  "versions": 1704
+  "versions": 1705
  },
  "items": [
   {
@@ -272,7 +272,7 @@ window.PROJECTS = {
    ],
    "created": "2026-08-03",
    "todo": 35,
-   "changelog": 149,
+   "changelog": 150,
    "purpose": "Mau 仓 = CatHome5 的施工仓。",
    "archived": false
   },

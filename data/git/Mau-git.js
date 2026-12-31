@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "146 次提交 · 2026-11 → 2026-12",
-    "ver": "7d2c76f",
+    "sub": "147 次提交 · 2026-11 → 2026-12",
+    "ver": "8aef78f",
     "updated": "2026-12-31",
     "contract": {
       "views": [
@@ -1970,6 +1970,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 7d2c76f"
+            },
+            {
+              "v": "8aef78f",
+              "date": "12-31",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "Rushiera v0.36.9 会话页信息位改版：前文（字符）| 缓存 输入总量/缓存命中量（会话命中率）[上次调用命中率] + tokens.lastRate",
+              "items": [
+                "Rushiera",
+                "8aef78fb2f"
+              ],
+              "status": "done",
+              "evidence": "git 8aef78f"
             }
           ]
         }
