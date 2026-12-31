@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "Mau",
     "title": "Mau 提交时间线",
-    "sub": "148 次提交 · 2026-11 → 2026-12",
-    "ver": "bb62c5c",
+    "sub": "149 次提交 · 2026-11 → 2026-12",
+    "ver": "34a1e86",
     "updated": "2026-12-31",
     "contract": {
       "views": [
@@ -1996,6 +1996,19 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git bb62c5c"
+            },
+            {
+              "v": "34a1e86",
+              "date": "12-31",
+              "group": "2026-12",
+              "lane": "other",
+              "title": "v0.36.9 项目挂载 readme 档微调：readme = 项目readme + L2/Job 对应 readme；运行模式内下拉只显档名+大小",
+              "items": [
+                "Rushiera",
+                "34a1e8629b"
+              ],
+              "status": "done",
+              "evidence": "git 34a1e86"
             }
           ]
         }
