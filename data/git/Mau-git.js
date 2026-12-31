@@ -4,7 +4,7 @@ window.ARCH = {
     "title": "Mau 提交时间线",
     "sub": "146 次提交 · 2026-11 → 2026-12",
     "ver": "7d2c76f",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "contract": {
       "views": [
         "git"

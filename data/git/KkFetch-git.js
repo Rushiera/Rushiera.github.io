@@ -4,7 +4,7 @@ window.ARCH = {
     "title": "KkFetch 提交时间线",
     "sub": "36 次提交 · 2026-11 → 2026-12",
     "ver": "12d944a",
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "contract": {
       "views": [
         "git"
