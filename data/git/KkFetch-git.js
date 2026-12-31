@@ -2,8 +2,8 @@ window.ARCH = {
   "meta": {
     "project": "KkFetch",
     "title": "KkFetch 提交时间线",
-    "sub": "36 次提交 · 2026-11 → 2026-12",
-    "ver": "12d944a",
+    "sub": "38 次提交 · 2026-11 → 2027-01",
+    "ver": "abc4d32",
     "updated": "2026-12-31",
     "contract": {
       "views": [
@@ -540,6 +540,32 @@ window.ARCH = {
               ],
               "status": "done",
               "evidence": "git 12d944a"
+            },
+            {
+              "v": "290d46e",
+              "date": "01-01",
+              "group": "2027-01",
+              "lane": "other",
+              "title": "v0.44.27 大于4G 弹窗勾选放行（全选 + 下载放行 / 取消放行）· /api/<site>/approve",
+              "items": [
+                "Rushiera",
+                "290d46ec83"
+              ],
+              "status": "done",
+              "evidence": "git 290d46e"
+            },
+            {
+              "v": "abc4d32",
+              "date": "01-01",
+              "group": "2027-01",
+              "lane": "other",
+              "title": "v0.44.28 大于4G 弹窗勾选显示合计大小（已选 N / M · 合计 X）",
+              "items": [
+                "Rushiera",
+                "abc4d32523"
+              ],
+              "status": "done",
+              "evidence": "git abc4d32"
             }
           ]
         }

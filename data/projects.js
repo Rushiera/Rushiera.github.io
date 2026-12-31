@@ -1,12 +1,12 @@
 window.PROJECTS = {
- "generatedAt": "2027-01-01 01:49",
+ "generatedAt": "2027-01-01 03:21",
  "public": true,
  "count": 18,
  "stats": {
-  "focus": 0,
-  "todoZone": 4,
+  "focus": 1,
+  "todoZone": 3,
   "active": 4,
-  "versions": 1709
+  "versions": 1711
  },
  "items": [
   {
@@ -197,7 +197,7 @@ window.PROJECTS = {
    "pid": "KkFetch",
    "layer": "tool",
    "type": "外部站点资源链接采集器（C# / .NET 8 工具链 · 三层程序集 + 进程内热重…",
-   "version": "v0.44.26",
+   "version": "v0.44.28",
    "worker": "Coder",
    "jobs": [
     "CSharp",
@@ -209,7 +209,7 @@ window.PROJECTS = {
    ],
    "created": "2026-09-25",
    "todo": 11,
-   "changelog": 80,
+   "changelog": 82,
    "purpose": "人在浏览器内",
    "archived": false
   },
