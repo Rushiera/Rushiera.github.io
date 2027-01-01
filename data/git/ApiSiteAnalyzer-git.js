@@ -4,7 +4,7 @@ window.ARCH = {
     "title": "ApiSiteAnalyzer 提交时间线",
     "sub": "51 次提交 · 2026-10 → 2026-12",
     "ver": "1542cf9",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "contract": {
       "views": [
         "git"

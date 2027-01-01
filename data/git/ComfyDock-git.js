@@ -4,7 +4,7 @@ window.ARCH = {
     "title": "ComfyDock 提交时间线",
     "sub": "43 次提交 · 2026-09 → 2026-12",
     "ver": "5cddb8b",
-    "updated": "2026-12-31",
+    "updated": "2027-01-01",
     "contract": {
       "views": [
         "git"
